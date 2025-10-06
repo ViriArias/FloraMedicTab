@@ -1,7 +1,7 @@
 import { PlantDetailModal } from '../PlantDetailModal';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
-import exampleImage from '@assets/generated_images/Chaya_medicinal_plant_leaves_c6fd2cee.png';
+import exampleImage from '@assets/tree-spinach-cnidoscolus-chayamansa-mcvaugh-very-nutritious-vegetable-scientifically-named-good-source-protein-vitamins-230715163_1759724080325.webp';
 
 export default function PlantDetailModalExample() {
   const [isOpen, setIsOpen] = useState(false);
@@ -24,7 +24,8 @@ export default function PlantDetailModalExample() {
       year: 2021,
       doi: "10.1016/j.jep.2021.114123",
       abstract: "Los estudios demuestran que la chaya posee propiedades hipoglucemiantes y antioxidantes significativas."
-    }
+    },
+    model3d: "/attached_assets/chaya_1759724153996.glb"
   };
 
   return (

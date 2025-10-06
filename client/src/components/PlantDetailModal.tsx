@@ -1,8 +1,10 @@
-import { X, Leaf, Droplets, Book, MapPin, FileText } from "lucide-react";
+import { X, Leaf, Droplets, Book, MapPin, FileText, Box } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader } from "@/components/ui/dialog";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
+import { useEffect } from "react";
+import "@google/model-viewer";
 
 interface Plant {
   id: number;
@@ -20,12 +22,21 @@ interface Plant {
     doi?: string;
     abstract: string;
   };
+  model3d?: string;
 }
 
 interface PlantDetailModalProps {
   plant: Plant | null;
   isOpen: boolean;
   onClose: () => void;
+}
+
+declare global {
+  namespace JSX {
+    interface IntrinsicElements {
+      'model-viewer': any;
+    }
+  }
 }
 
 export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalProps) {
@@ -141,6 +152,35 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
               </p>
             </div>
           </div>
+
+          {plant.model3d && (
+            <>
+              <Separator />
+              <div>
+                <div className="flex items-center gap-2 mb-3">
+                  <Box className="h-5 w-5 text-primary" />
+                  <h3 className="font-semibold text-xl">Objetos 3D</h3>
+                </div>
+                <div className="rounded-lg overflow-hidden bg-muted/30 border border-border">
+                  <model-viewer
+                    src={plant.model3d}
+                    alt={`Modelo 3D de ${plant.name}`}
+                    auto-rotate
+                    camera-controls
+                    shadow-intensity="1"
+                    style={{
+                      width: '100%',
+                      height: '400px',
+                    }}
+                    data-testid="model-3d-viewer"
+                  />
+                </div>
+                <p className="text-sm text-muted-foreground mt-3">
+                  Interactúa con el modelo 3D: rota, acerca y explora la estructura de la planta
+                </p>
+              </div>
+            </>
+          )}
         </div>
       </DialogContent>
     </Dialog>

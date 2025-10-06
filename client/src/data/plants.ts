@@ -1,5 +1,5 @@
 import hierba_sapo from "@assets/generated_images/Hierba_del_Sapo_medicinal_plant_3b1ddb4e.png";
-import chaya from "@assets/generated_images/Chaya_medicinal_plant_leaves_c6fd2cee.png";
+import chaya from "@assets/tree-spinach-cnidoscolus-chayamansa-mcvaugh-very-nutritious-vegetable-scientifically-named-good-source-protein-vitamins-230715163_1759724080325.webp";
 import epazote from "@assets/generated_images/Epazote_medicinal_herb_plant_04a06167.png";
 import sabila from "@assets/generated_images/Aloe_Vera_succulent_plant_801f1690.png";
 import guanabana from "@assets/generated_images/Guanabana_fruit_and_leaves_f2bae216.png";
@@ -29,6 +29,7 @@ export interface Plant {
     doi?: string;
     abstract: string;
   };
+  model3d?: string;
 }
 
 export const plants: Plant[] = [
@@ -72,7 +73,8 @@ export const plants: Plant[] = [
       year: 2020,
       doi: "10.1007/s11130-020-00825-4",
       abstract: "La chaya presenta alto contenido de antioxidantes, propiedades hipoglucemiantes y capacidad para reducir niveles de colesterol, confirmando su valor nutricional y terapéutico."
-    }
+    },
+    model3d: "/attached_assets/chaya_1759724153996.glb"
   },
   {
     id: 3,
