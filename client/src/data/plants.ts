@@ -9,6 +9,17 @@ import muicle from "@assets/MUICLE_1760303653020.jpg";
 import oreganon from "@assets/OREGANON_1760303724033.jpeg";
 import papaloquelite from "@assets/PAPALOQUELITE_1760303759788.jpg";
 
+import hojaAranaGal1 from "@assets/hoja de araña_1760304655835.jpeg";
+import hojaAranaGal2 from "@assets/WhatsApp Image 2025-10-12 at 1.50.12 PM (2)_1760304655836.jpeg";
+import hojaAranaGal3 from "@assets/WhatsApp Image 2025-10-12 at 1.50.12 PM (3)_1760304655836.jpeg";
+import hojaAranaGal4 from "@assets/WhatsApp Image 2025-10-12 at 1.50.13 PM (1)_1760304655837.jpeg";
+import hojaAranaGal5 from "@assets/WhatsApp Image 2025-10-12 at 1.50.13 PM (2)_1760304655838.jpeg";
+import hojaAranaGal6 from "@assets/WhatsApp Image 2025-10-12 at 1.50.13 PM (3)_1760304655838.jpeg";
+import hojaAranaGal7 from "@assets/WhatsApp Image 2025-10-12 at 1.50.13 PM_1760304655839.jpeg";
+import hojaAranaGal8 from "@assets/araña (1)_1760304655839.jpeg";
+import hojaAranaGal9 from "@assets/araña (2)_1760304655840.jpeg";
+import hojaAranaGal10 from "@assets/araña (3)_1760304655840.jpeg";
+
 export interface Plant {
   id: number;
   name: string;
@@ -26,6 +37,7 @@ export interface Plant {
     abstract: string;
   };
   model3d?: string;
+  gallery?: string[];
 }
 
 export const plants: Plant[] = [
@@ -128,12 +140,24 @@ export const plants: Plant[] = [
     ],
     location: "Cultivada en hogares de Tabasco como planta ornamental y medicinal en todos los municipios",
     scientificValidation: {
-      authors: "Wolverton BC, et al.",
-      journal: "Journal of the Mississippi Academy of Sciences",
-      year: 2018,
-      doi: "10.1016/j.buildenv.2018.09.038",
-      abstract: "Chlorophytum comosum demuestra capacidad de absorción de contaminantes del aire y posee compuestos con propiedades antiinflamatorias y cicatrizantes."
-    }
+      authors: "Masondo NA, et al.",
+      journal: "Plants",
+      year: 2022,
+      doi: "10.3390/plants11030300",
+      abstract: "Chlorophytum comosum presenta actividad antiproliferativa significativa contra células cancerígenas, particularmente de origen hematológico y tumores sólidos. Los extractos de raíz contienen compuestos bioactivos con propiedades antioxidantes, antiinflamatorias y citotóxicas. Se han identificado ácidos grasos poliinsaturados (ácido 9,12-octadecadienoico), neofitadieno y n-hexadecanoico como componentes mayoritarios con potencial terapéutico. La planta también demuestra capacidad de purificación del aire removiendo formaldehído y monóxido de carbono."
+    },
+    gallery: [
+      hojaAranaGal1,
+      hojaAranaGal2,
+      hojaAranaGal3,
+      hojaAranaGal4,
+      hojaAranaGal5,
+      hojaAranaGal6,
+      hojaAranaGal7,
+      hojaAranaGal8,
+      hojaAranaGal9,
+      hojaAranaGal10
+    ]
   },
   {
     id: 6,

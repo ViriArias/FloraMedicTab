@@ -1,4 +1,4 @@
-import { X, Leaf, Droplets, Book, MapPin, FileText, Box } from "lucide-react";
+import { X, Leaf, Droplets, Book, MapPin, FileText, Box, Images } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader } from "@/components/ui/dialog";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
@@ -23,6 +23,7 @@ interface Plant {
     abstract: string;
   };
   model3d?: string;
+  gallery?: string[];
 }
 
 interface PlantDetailModalProps {
@@ -152,6 +153,33 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
               </p>
             </div>
           </div>
+
+          {plant.gallery && plant.gallery.length > 0 && (
+            <>
+              <Separator />
+              <div>
+                <div className="flex items-center gap-2 mb-3">
+                  <Images className="h-5 w-5 text-primary" />
+                  <h3 className="font-semibold text-xl">Galería de Imágenes</h3>
+                </div>
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                  {plant.gallery.map((img, index) => (
+                    <div
+                      key={index}
+                      className="relative aspect-square rounded-lg overflow-hidden border border-border hover-elevate cursor-pointer group"
+                      data-testid={`gallery-image-${index}`}
+                    >
+                      <img
+                        src={img}
+                        alt={`${plant.name} - Imagen ${index + 1}`}
+                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                      />
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </>
+          )}
 
           {plant.model3d && (
             <>
