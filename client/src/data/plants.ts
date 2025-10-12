@@ -129,22 +129,22 @@ export const plants: Plant[] = [
   {
     id: 5,
     name: "Hoja de araña",
-    scientificName: "Chlorophytum comosum",
+    scientificName: "Acalypha arvensis",
     image: hojaArana,
-    characteristics: "Planta herbácea perenne con hojas largas, lineales y arqueadas de color verde con franjas blancas o cremas. Produce estolones con pequeñas plantas.",
-    traditionalUse: "Utilizada tradicionalmente para purificar el ambiente, tratar afecciones respiratorias, quemaduras leves y como planta medicinal en infusiones digestivas.",
+    characteristics: "Planta herbácea perenne de la familia Euphorbiaceae, utilizada desde hace siglos en la medicina tradicional. Presenta hojas alternas y flores pequeñas agrupadas en espigas.",
+    traditionalUse: "Utilizada tradicionalmente para tratar enfermedades infecciosas, inflamaciones, heridas y como antibacteriano natural. Es apreciada en la medicina popular de Tabasco por sus propiedades curativas.",
     preparation: [
-      "Infusión: 3-5 hojas en 1 litro de agua para problemas digestivos",
-      "Uso tópico: savia de hojas frescas sobre quemaduras leves",
-      "Purificación: planta viva en interiores para mejorar calidad del aire"
+      "Extracto etanólico: maceración de partes aéreas de la planta para uso antibacteriano",
+      "Infusión: hojas secas en agua caliente para infecciones",
+      "Cataplasma: hojas machacadas aplicadas sobre heridas e inflamaciones"
     ],
-    location: "Cultivada en hogares de Tabasco como planta ornamental y medicinal en todos los municipios",
+    location: "Se encuentra en zonas tropicales de Tabasco, común en terrenos cultivados y áreas silvestres de todos los municipios",
     scientificValidation: {
-      authors: "Masondo NA, et al.",
+      authors: "Ble-González EA, Gómez-Rivera A, Zamilpa A, López-Rodríguez R, Lobato-García CE, Álvarez-Fitz P, Gutierrez-Roman AS, Perez-García MD, Bugarin A, González-Cortazar M",
       journal: "Plants",
       year: 2022,
       doi: "10.3390/plants11030300",
-      abstract: "Chlorophytum comosum presenta actividad antiproliferativa significativa contra células cancerígenas, particularmente de origen hematológico y tumores sólidos. Los extractos de raíz contienen compuestos bioactivos con propiedades antioxidantes, antiinflamatorias y citotóxicas. Se han identificado ácidos grasos poliinsaturados (ácido 9,12-octadecadienoico), neofitadieno y n-hexadecanoico como componentes mayoritarios con potencial terapéutico. La planta también demuestra capacidad de purificación del aire removiendo formaldehído y monóxido de carbono."
+      abstract: "Acalypha arvensis demuestra potente actividad antibacteriana contra Staphylococcus aureus sensible y resistente a meticilina (MRSA), Klebsiella pneumoniae y Pseudomonas aeruginosa. El extracto etanólico contiene elagitaninos (corilagina), fenoles y flavonoides como compuestos bioactivos principales. La corilagina fue identificada por primera vez en esta especie. Estos hallazgos validan el uso tradicional de A. arvensis en el tratamiento de enfermedades infecciosas y respaldan su potencial como fuente de nuevos agentes antibacterianos frente a la resistencia antimicrobiana."
     },
     gallery: [
       hojaAranaGal1,
