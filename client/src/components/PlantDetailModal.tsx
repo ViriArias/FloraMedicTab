@@ -1,9 +1,9 @@
-import { X, Leaf, Droplets, Book, MapPin, FileText, Box, Images } from "lucide-react";
+import { X, Leaf, Droplets, Book, MapPin, FileText, Box, Images, ZoomIn } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader } from "@/components/ui/dialog";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
-import { useEffect } from "react";
+import { useState } from "react";
 import "@google/model-viewer";
 
 interface Plant {
@@ -41,10 +41,13 @@ declare global {
 }
 
 export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalProps) {
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
+  
   if (!plant) return null;
 
   return (
-    <Dialog open={isOpen} onOpenChange={onClose}>
+    <>
+      <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-4xl max-h-[90vh] overflow-y-auto p-0">
         <DialogHeader className="relative">
           <div className="relative h-64 w-full">
@@ -166,7 +169,8 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
                   {plant.gallery.map((img, index) => (
                     <div
                       key={index}
-                      className="relative aspect-square rounded-lg overflow-hidden border border-border hover-elevate cursor-pointer group"
+                      onClick={() => setSelectedImage(img)}
+                      className="relative aspect-square rounded-lg overflow-visible border border-border hover-elevate cursor-pointer group"
                       data-testid={`gallery-image-${index}`}
                     >
                       <img
@@ -174,6 +178,9 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
                         alt={`${plant.name} - Imagen ${index + 1}`}
                         className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
                       />
+                      <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                        <ZoomIn className="h-8 w-8 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                      </div>
                     </div>
                   ))}
                 </div>
@@ -211,6 +218,30 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
           )}
         </div>
       </DialogContent>
-    </Dialog>
+      </Dialog>
+
+      {selectedImage && (
+        <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
+          <DialogContent className="max-w-7xl p-0 bg-transparent border-none">
+            <div className="relative">
+              <Button
+                variant="ghost"
+                size="icon"
+                onClick={() => setSelectedImage(null)}
+                className="absolute top-4 right-4 z-10 bg-background/80 backdrop-blur-sm hover:bg-background/90"
+                data-testid="button-close-zoom"
+              >
+                <X className="h-5 w-5" />
+              </Button>
+              <img
+                src={selectedImage}
+                alt="Imagen ampliada"
+                className="w-full h-auto max-h-[90vh] object-contain rounded-lg"
+              />
+            </div>
+          </DialogContent>
+        </Dialog>
+      )}
+    </>
   );
 }
