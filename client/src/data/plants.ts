@@ -105,7 +105,8 @@ export const plants: Plant[] = [
       year: 2019,
       doi: "10.1016/j.jep.2019.111891",
       abstract: "El chipilín contiene flavonoides y alcaloides con propiedades sedantes y lactogénicas, validando su uso tradicional en medicina popular."
-    }
+    },
+    model3d: "/attached_assets/chipilin_1760324075402.glb"
   },
   {
     id: 3,
@@ -126,7 +127,8 @@ export const plants: Plant[] = [
       year: 2020,
       doi: "10.1186/s12906-020-02845-9",
       abstract: "Los taninos y compuestos fenólicos del cuijinicuil demuestran actividad astringente y antidiarreica, respaldando su uso medicinal tradicional."
-    }
+    },
+    model3d: "/attached_assets/cuiji_1760324075407.glb"
   },
   {
     id: 4,
@@ -147,7 +149,8 @@ export const plants: Plant[] = [
       year: 2021,
       doi: "10.1016/S2222-1808(13)60052-3",
       abstract: "El cundeamor contiene polipéptido-P y charantina con efectos hipoglucemiantes comprobados, siendo efectivo en el manejo de diabetes mellitus."
-    }
+    },
+    model3d: "/attached_assets/cundeamor_1760324075410.glb"
   },
   {
     id: 5,
@@ -202,7 +205,8 @@ export const plants: Plant[] = [
       year: 2019,
       doi: "10.1016/j.jep.2019.112234",
       abstract: "Christia obcordata contiene flavonoides y saponinas con actividad antitusiva, expectorante y hepatoprotectora significativa."
-    }
+    },
+    model3d: "/attached_assets/hojamurcielago_1760324075401.glb"
   },
   {
     id: 7,
@@ -223,7 +227,8 @@ export const plants: Plant[] = [
       year: 2020,
       doi: "10.1080/13880209.2020.1738504",
       abstract: "Tradescantia spathacea presenta compuestos fenólicos con propiedades antiinflamatorias, antimicrobianas y cicatrizantes comprobadas."
-    }
+    },
+    model3d: "/attached_assets/morado_1760324075409.glb"
   },
   {
     id: 8,
@@ -244,7 +249,8 @@ export const plants: Plant[] = [
       year: 2021,
       doi: "10.1016/j.jep.2021.113876",
       abstract: "Justicia spicigera contiene compuestos con actividad hipoglucemiante, antioxidante y hematopoyética, validando sus usos tradicionales."
-    }
+    },
+    model3d: "/attached_assets/muicle_1760324075408.glb"
   },
   {
     id: 9,
@@ -265,7 +271,8 @@ export const plants: Plant[] = [
       year: 2019,
       doi: "10.4103/phrev.phrev_1_16",
       abstract: "Plectranthus amboinicus presenta timol y carvacrol con propiedades expectorantes, antimicrobianas y antiinflamatorias significativas."
-    }
+    },
+    model3d: "/attached_assets/oreganon_1760324075409.glb"
   },
   {
     id: 10,
@@ -286,6 +293,7 @@ export const plants: Plant[] = [
       year: 2020,
       doi: "10.1111/1750-3841.15213",
       abstract: "Porophyllum ruderale contiene compuestos fenólicos y terpenos con actividad antioxidante, hipotensora y antimicrobiana comprobada."
-    }
+    },
+    model3d: "/attached_assets/papaloquelite_1760324075408.glb"
   }
 ];
