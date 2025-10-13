@@ -31,6 +31,20 @@ import chayaGal8 from "@assets/istockphoto-1163457604-170667a_1760323223477.jpg"
 import chayaGal9 from "@assets/CHAYA_1760323223483.jpg";
 import chayaGal10 from "@assets/chayamansa_1760323223484.webp";
 
+import cundeamorGal1 from "@assets/cundeamor_gal_1.jpeg";
+import cundeamorGal2 from "@assets/cundeamor_gal_2.jpeg";
+import cundeamorGal3 from "@assets/cundeamor_gal_3.jpeg";
+import cundeamorGal4 from "@assets/cundeamor_gal_4.jpeg";
+import cundeamorGal5 from "@assets/cundeamor_gal_5.jpeg";
+import cundeamorGal6 from "@assets/cundeamor_gal_6.jpeg";
+import cundeamorGal7 from "@assets/cundeamor_gal_7.jpeg";
+import cundeamorGal8 from "@assets/cundeamor_gal_8.jpeg";
+import cundeamorGal9 from "@assets/cundeamor_gal_9.jpeg";
+import cundeamorGal10 from "@assets/cundeamor_gal_10.jpeg";
+import cundeamorGal11 from "@assets/cundeamor_gal_11.jpeg";
+import cundeamorGal12 from "@assets/cundeamor_gal_12.jpeg";
+import cundeamorGal13 from "@assets/cundeamor_gal_13.jpeg";
+
 export interface Plant {
   id: number;
   name: string;
@@ -150,7 +164,22 @@ export const plants: Plant[] = [
       doi: "10.1016/S2222-1808(13)60052-3",
       abstract: "El cundeamor contiene polipéptido-P y charantina con efectos hipoglucemiantes comprobados, siendo efectivo en el manejo de diabetes mellitus."
     },
-    model3d: "/attached_assets/cundeamor_1760324075410.glb"
+    model3d: "/attached_assets/cundeamor_1760324075410.glb",
+    gallery: [
+      cundeamorGal1,
+      cundeamorGal2,
+      cundeamorGal3,
+      cundeamorGal4,
+      cundeamorGal5,
+      cundeamorGal6,
+      cundeamorGal7,
+      cundeamorGal8,
+      cundeamorGal9,
+      cundeamorGal10,
+      cundeamorGal11,
+      cundeamorGal12,
+      cundeamorGal13
+    ]
   },
   {
     id: 5,
