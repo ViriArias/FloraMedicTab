@@ -59,6 +59,18 @@ import magueyMoradoGal11 from "@assets/maguey_morado_gal_11.jpeg";
 import magueyMoradoGal12 from "@assets/maguey_morado_gal_12.jpeg";
 import magueyMoradoGal13 from "@assets/maguey_morado_gal_13.jpeg";
 
+import oreganonGal1 from "@assets/oreganon_gal_1.jpeg";
+import oreganonGal2 from "@assets/oreganon_gal_2.jpeg";
+import oreganonGal3 from "@assets/oreganon_gal_3.jpeg";
+import oreganonGal4 from "@assets/oreganon_gal_4.jpeg";
+import oreganonGal5 from "@assets/oreganon_gal_5.jpeg";
+import oreganonGal6 from "@assets/oreganon_gal_6.jpeg";
+import oreganonGal7 from "@assets/oreganon_gal_7.jpeg";
+import oreganonGal8 from "@assets/oreganon_gal_8.jpeg";
+import oreganonGal9 from "@assets/oreganon_gal_9.jpeg";
+import oreganonGal10 from "@assets/oreganon_gal_10.jpeg";
+import oreganonGal11 from "@assets/oreganon_gal_11.jpeg";
+
 export interface Plant {
   id: number;
   name: string;
@@ -330,7 +342,20 @@ export const plants: Plant[] = [
       doi: "10.4103/phrev.phrev_1_16",
       abstract: "Plectranthus amboinicus presenta timol y carvacrol con propiedades expectorantes, antimicrobianas y antiinflamatorias significativas."
     },
-    model3d: "/attached_assets/oreganon_1760324075409.glb"
+    model3d: "/attached_assets/oreganon_1760324075409.glb",
+    gallery: [
+      oreganonGal1,
+      oreganonGal2,
+      oreganonGal3,
+      oreganonGal4,
+      oreganonGal5,
+      oreganonGal6,
+      oreganonGal7,
+      oreganonGal8,
+      oreganonGal9,
+      oreganonGal10,
+      oreganonGal11
+    ]
   },
   {
     id: 10,
