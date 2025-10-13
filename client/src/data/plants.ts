@@ -20,6 +20,17 @@ import hojaAranaGal8 from "@assets/araña (1)_1760304655839.jpeg";
 import hojaAranaGal9 from "@assets/araña (2)_1760304655840.jpeg";
 import hojaAranaGal10 from "@assets/araña (3)_1760304655840.jpeg";
 
+import chayaGal1 from "@assets/WhatsApp Image 2025-10-12 at 1.50.42 PM (5)_1760323174053.jpeg";
+import chayaGal2 from "@assets/WhatsApp Image 2025-10-12 at 1.50.42 PM (6)_1760323174054.jpeg";
+import chayaGal3 from "@assets/WhatsApp Image 2025-10-12 at 1.50.42 PM (7)_1760323174055.jpeg";
+import chayaGal4 from "@assets/WhatsApp Image 2025-10-12 at 1.50.43 PM (1)_1760323174056.jpeg";
+import chayaGal5 from "@assets/WhatsApp Image 2025-10-12 at 1.50.43 PM (2)_1760323174057.jpeg";
+import chayaGal6 from "@assets/WhatsApp Image 2025-10-12 at 1.50.43 PM_1760323174058.jpeg";
+import chayaGal7 from "@assets/Cnidoscolus acotinifolius (1)_1760323223476.jpg";
+import chayaGal8 from "@assets/istockphoto-1163457604-170667a_1760323223477.jpg";
+import chayaGal9 from "@assets/CHAYA_1760323223483.jpg";
+import chayaGal10 from "@assets/chayamansa_1760323223484.webp";
+
 export interface Plant {
   id: number;
   name: string;
@@ -61,7 +72,19 @@ export const plants: Plant[] = [
       doi: "10.1007/s11130-020-00825-4",
       abstract: "La chaya presenta alto contenido de antioxidantes, propiedades hipoglucemiantes y capacidad para reducir niveles de colesterol, confirmando su valor nutricional y terapéutico."
     },
-    model3d: "/attached_assets/chaya_1759724153996.glb"
+    model3d: "/attached_assets/chaya_1759724153996.glb",
+    gallery: [
+      chayaGal1,
+      chayaGal2,
+      chayaGal3,
+      chayaGal4,
+      chayaGal5,
+      chayaGal6,
+      chayaGal7,
+      chayaGal8,
+      chayaGal9,
+      chayaGal10
+    ]
   },
   {
     id: 2,
@@ -146,6 +169,7 @@ export const plants: Plant[] = [
       doi: "10.3390/plants11030300",
       abstract: "Acalypha arvensis demuestra potente actividad antibacteriana contra Staphylococcus aureus sensible y resistente a meticilina (MRSA), Klebsiella pneumoniae y Pseudomonas aeruginosa. El extracto etanólico contiene elagitaninos (corilagina), fenoles y flavonoides como compuestos bioactivos principales. La corilagina fue identificada por primera vez en esta especie. Estos hallazgos validan el uso tradicional de A. arvensis en el tratamiento de enfermedades infecciosas y respaldan su potencial como fuente de nuevos agentes antibacterianos frente a la resistencia antimicrobiana."
     },
+    model3d: "/attached_assets/hojarana_1760323342463.glb",
     gallery: [
       hojaAranaGal1,
       hojaAranaGal2,

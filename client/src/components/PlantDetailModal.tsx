@@ -3,7 +3,7 @@ import { Dialog, DialogContent, DialogHeader } from "@/components/ui/dialog";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import "@google/model-viewer";
 
 interface Plant {
@@ -42,6 +42,24 @@ declare global {
 
 export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalProps) {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
+  const [modelError, setModelError] = useState(false);
+  const modelViewerRef = useRef<any>(null);
+  
+  useEffect(() => {
+    if (!plant?.model3d || !isOpen) return;
+    
+    const handleError = (error: any) => {
+      console.warn("Model viewer error (non-critical):", error);
+      setModelError(true);
+    };
+    
+    window.addEventListener('error', handleError);
+    
+    return () => {
+      window.removeEventListener('error', handleError);
+      setModelError(false);
+    };
+  }, [plant?.model3d, isOpen]);
   
   if (!plant) return null;
 
@@ -196,23 +214,35 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
                   <Box className="h-5 w-5 text-primary" />
                   <h3 className="font-semibold text-xl">Objetos 3D</h3>
                 </div>
-                <div className="rounded-lg overflow-hidden bg-muted/30 border border-border">
-                  <model-viewer
-                    src={plant.model3d}
-                    alt={`Modelo 3D de ${plant.name}`}
-                    auto-rotate
-                    camera-controls
-                    shadow-intensity="1"
-                    style={{
-                      width: '100%',
-                      height: '400px',
-                    }}
-                    data-testid="model-3d-viewer"
-                  />
-                </div>
-                <p className="text-sm text-muted-foreground mt-3">
-                  Interactúa con el modelo 3D: rota, acerca y explora la estructura de la planta
-                </p>
+                {!modelError ? (
+                  <>
+                    <div className="rounded-lg overflow-hidden bg-muted/30 border border-border">
+                      <model-viewer
+                        ref={modelViewerRef}
+                        src={plant.model3d}
+                        alt={`Modelo 3D de ${plant.name}`}
+                        auto-rotate
+                        camera-controls
+                        shadow-intensity="1"
+                        style={{
+                          width: '100%',
+                          height: '400px',
+                        }}
+                        data-testid="model-3d-viewer"
+                      />
+                    </div>
+                    <p className="text-sm text-muted-foreground mt-3">
+                      Interactúa con el modelo 3D: rota, acerca y explora la estructura de la planta
+                    </p>
+                  </>
+                ) : (
+                  <div className="rounded-lg bg-muted/30 border border-border p-8 text-center">
+                    <Box className="h-12 w-12 text-muted-foreground mx-auto mb-3" />
+                    <p className="text-sm text-muted-foreground">
+                      El modelo 3D no está disponible en este navegador
+                    </p>
+                  </div>
+                )}
               </div>
             </>
           )}
