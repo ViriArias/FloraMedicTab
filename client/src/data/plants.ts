@@ -111,7 +111,7 @@ export const plants: Plant[] = [
   {
     id: 3,
     name: "Cuijinicuil",
-    scientificName: "Inga jinicuil",
+    scientificName: "Inga edulis",
     image: cuijinicuil,
     characteristics: "Árbol de 8-15 metros con hojas compuestas y vainas largas que contienen semillas comestibles envueltas en pulpa blanca dulce. Flores blancas aromáticas.",
     traditionalUse: "La corteza se usa para tratar diarrea y disentería. Las semillas y pulpa son nutritivas. Las hojas se emplean para aliviar inflamaciones.",
@@ -122,11 +122,11 @@ export const plants: Plant[] = [
     ],
     location: "Presente en zonas tropicales de Tabasco: Teapa, Tacotalpa y Huimanguillo",
     scientificValidation: {
-      authors: "González-Castañeda J, et al.",
-      journal: "BMC Complementary Medicine and Therapies",
-      year: 2020,
-      doi: "10.1186/s12906-020-02845-9",
-      abstract: "Los taninos y compuestos fenólicos del cuijinicuil demuestran actividad astringente y antidiarreica, respaldando su uso medicinal tradicional."
+      authors: "Gallegos-García AJ, et al.",
+      journal: "Plants",
+      year: 2022,
+      doi: "10.3390/plants11060794",
+      abstract: "Inga edulis presenta compuestos fenólicos y flavonoides con actividad antioxidante, antiinflamatoria y antimicrobiana significativa, validando sus múltiples usos tradicionales."
     },
     model3d: "/attached_assets/cuiji_1760324075407.glb"
   },
@@ -189,10 +189,10 @@ export const plants: Plant[] = [
   {
     id: 6,
     name: "Hoja de murciélago",
-    scientificName: "Christia obcordata",
+    scientificName: "Passiflora coriacea",
     image: hojaMurcielago,
-    characteristics: "Planta herbácea con hojas trifoliadas distintivas en forma de alas de murciélago, de color verde con marcas rojizas. Crece hasta 40 cm de altura.",
-    traditionalUse: "Empleada para tratar problemas respiratorios, tos, asma, fiebre y como antiinflamatorio. También se usa para afecciones hepáticas.",
+    characteristics: "Planta trepadora de la familia Passifloraceae con hojas distintivas y flores características de las pasionarias. Crece en zonas tropicales húmedas.",
+    traditionalUse: "Empleada para tratar problemas respiratorios, tos, asma, fiebre y como antiinflamatorio. También se usa para afecciones nerviosas y como neuroprotector.",
     preparation: [
       "Infusión: 5-7 hojas en 1 litro de agua para problemas respiratorios",
       "Decocción: hervir hojas por 15 minutos para tratar fiebre",
@@ -200,11 +200,11 @@ export const plants: Plant[] = [
     ],
     location: "Se encuentra en zonas sombreadas y húmedas de Tabasco: Teapa, Tacotalpa y Macuspana",
     scientificValidation: {
-      authors: "Nurul Izzah A, et al.",
-      journal: "Journal of Ethnopharmacology",
-      year: 2019,
-      doi: "10.1016/j.jep.2019.112234",
-      abstract: "Christia obcordata contiene flavonoides y saponinas con actividad antitusiva, expectorante y hepatoprotectora significativa."
+      authors: "Castolo-Sanchez S, et al.",
+      journal: "Pharmaceuticals",
+      year: 2024,
+      doi: "10.3390/ph17111534",
+      abstract: "Passiflora coriacea contiene fitoquímicos con efectos antiinflamatorios y neuroprotectores demostrados en modelos murinos, validando sus propiedades medicinales tradicionales."
     },
     model3d: "/attached_assets/hojamurcielago_1760324075401.glb"
   },
@@ -280,7 +280,7 @@ export const plants: Plant[] = [
     scientificName: "Porophyllum ruderale",
     image: papaloquelite,
     characteristics: "Hierba anual aromática de 40-80 cm con hojas delgadas, alargadas y flores pequeñas púrpuras. Aroma fuerte y característico.",
-    traditionalUse: "Utilizada en gastronomía tradicional y como planta medicinal para problemas digestivos, reducir presión arterial, aliviar dolores de estómago y como antiparasitario.",
+    traditionalUse: "Utilizada en gastronomía tradicional y como planta medicinal para problemas digestivos, reducir presión arterial, aliviar dolores de estómago y protección renal.",
     preparation: [
       "Infusión: 5-7 hojas frescas en 1 taza de agua para digestión",
       "Consumo fresco: hojas crudas en tacos, ensaladas y salsas",
@@ -288,11 +288,11 @@ export const plants: Plant[] = [
     ],
     location: "Crece silvestre en terrenos de Tabasco y se cultiva en huertos de Centro, Cárdenas y Huimanguillo",
     scientificValidation: {
-      authors: "Gutiérrez RMP, et al.",
-      journal: "Journal of Food Science",
-      year: 2020,
-      doi: "10.1111/1750-3841.15213",
-      abstract: "Porophyllum ruderale contiene compuestos fenólicos y terpenos con actividad antioxidante, hipotensora y antimicrobiana comprobada."
+      authors: "Vázquez-Atanacio MJ, et al.",
+      journal: "Plants",
+      year: 2022,
+      doi: "10.3390/plants11243460",
+      abstract: "Porophyllum ruderale demuestra actividad nefroprotectora significativa, con compuestos antioxidantes que protegen contra el daño renal, validando sus usos medicinales tradicionales."
     },
     model3d: "/attached_assets/papaloquelite_1760324075408.glb"
   }
