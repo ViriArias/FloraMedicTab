@@ -45,6 +45,20 @@ import cundeamorGal11 from "@assets/cundeamor_gal_11.jpeg";
 import cundeamorGal12 from "@assets/cundeamor_gal_12.jpeg";
 import cundeamorGal13 from "@assets/cundeamor_gal_13.jpeg";
 
+import magueyMoradoGal1 from "@assets/maguey_morado_gal_1.jpeg";
+import magueyMoradoGal2 from "@assets/maguey_morado_gal_2.png";
+import magueyMoradoGal3 from "@assets/maguey_morado_gal_3.jpeg";
+import magueyMoradoGal4 from "@assets/maguey_morado_gal_4.jpeg";
+import magueyMoradoGal5 from "@assets/maguey_morado_gal_5.jpeg";
+import magueyMoradoGal6 from "@assets/maguey_morado_gal_6.jpeg";
+import magueyMoradoGal7 from "@assets/maguey_morado_gal_7.jpeg";
+import magueyMoradoGal8 from "@assets/maguey_morado_gal_8.jpeg";
+import magueyMoradoGal9 from "@assets/maguey_morado_gal_9.jpeg";
+import magueyMoradoGal10 from "@assets/maguey_morado_gal_10.jpeg";
+import magueyMoradoGal11 from "@assets/maguey_morado_gal_11.jpeg";
+import magueyMoradoGal12 from "@assets/maguey_morado_gal_12.jpeg";
+import magueyMoradoGal13 from "@assets/maguey_morado_gal_13.jpeg";
+
 export interface Plant {
   id: number;
   name: string;
@@ -257,7 +271,22 @@ export const plants: Plant[] = [
       doi: "10.1080/13880209.2020.1738504",
       abstract: "Tradescantia spathacea presenta compuestos fenólicos con propiedades antiinflamatorias, antimicrobianas y cicatrizantes comprobadas."
     },
-    model3d: "/attached_assets/morado_1760324075409.glb"
+    model3d: "/attached_assets/morado_1760324075409.glb",
+    gallery: [
+      magueyMoradoGal1,
+      magueyMoradoGal2,
+      magueyMoradoGal3,
+      magueyMoradoGal4,
+      magueyMoradoGal5,
+      magueyMoradoGal6,
+      magueyMoradoGal7,
+      magueyMoradoGal8,
+      magueyMoradoGal9,
+      magueyMoradoGal10,
+      magueyMoradoGal11,
+      magueyMoradoGal12,
+      magueyMoradoGal13
+    ]
   },
   {
     id: 8,
