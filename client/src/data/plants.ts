@@ -528,7 +528,7 @@ export const plants: Plant[] = [
       longitude: -93.2045
     },
     scientificValidation: {
-      authors: "Bello-Martínez J, Jiménez-Estrada M, Rosas-Acevedo JL, et al.",
+      authors: "Bello-Martínez J, Jiménez-Estrada M, Rosas-Acevedo JL, Avila-Caballero LP, Vidal-Gutierrez M, Patiño-Morales C, Ortiz-Sánchez E, Robles-Zepeda RE",
       journal: "Pharmacognosy Magazine",
       year: 2017,
       doi: "10.3390/molecules22091405",
