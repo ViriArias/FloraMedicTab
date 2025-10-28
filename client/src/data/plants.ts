@@ -142,8 +142,7 @@ export const plants: Plant[] = [
       chayaGal6,
       chayaGal7,
       chayaGal8,
-      chayaGal9,
-      chayaGal10
+      chayaGal9
     ]
   },
   {
