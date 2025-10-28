@@ -151,7 +151,14 @@ export const plants: Plant[] = [
     name: "Chipilín",
     scientificName: "Crotalaria longirostrata",
     image: chipilin,
-    characteristics: "Planta herbácea o arbustiva de 1-2 metros de altura con hojas trifoliadas de color verde intenso. Sus hojas son comestibles y aromáticas.",
+    traditionalNames: [
+      "Chepil (Náhuatl)",
+      "Tzopilín",
+      "Chipilín de monte",
+      "Chípil",
+      "Guapaque"
+    ],
+    characteristics: "Planta herbácea o arbustiva de la familia Fabaceae de 1-2 metros de altura. Tallos erectos, ramificados y ligeramente pubescentes. Hojas trifoliadas alternas de color verde intenso, con foliolos lanceolados de 3-6 cm de largo. Flores pequeñas amarillas agrupadas en racimos axilares. Vainas aplanadas conteniendo 4-6 semillas. Las hojas son comestibles, aromáticas y de sabor suave. Rica en proteínas vegetales (hasta 8%), calcio, hierro, betacaroteno y fibra. Planta nitrogenante que mejora la fertilidad del suelo. Crece rápidamente en suelos húmedos y bien drenados.",
     traditionalUse: "Utilizada en la gastronomía tradicional y como planta medicinal para aliviar dolores de cabeza, mejorar la lactancia materna y como sedante natural.",
     preparation: [
       "Infusión: 5-7 hojas en 1 taza de agua caliente para dolor de cabeza",
@@ -159,6 +166,10 @@ export const plants: Plant[] = [
       "Té lactogénico: infusión de hojas para estimular producción de leche materna"
     ],
     location: "Común en zonas húmedas de Tabasco, especialmente en Centro, Macuspana y Tenosique",
+    mapCoordinates: {
+      latitude: 17.6619,
+      longitude: -92.6004
+    },
     scientificValidation: {
       authors: "Martínez-Campos AR, et al.",
       journal: "Journal of Ethnopharmacology",
@@ -173,7 +184,15 @@ export const plants: Plant[] = [
     name: "Cocohite",
     scientificName: "Gliricidia sepium (Jacq.) Steud.",
     image: cocohite,
-    characteristics: "Árbol caducifolio de la familia Fabaceae de 5-12 metros de altura, con corteza lisa grisácea y hojas compuestas imparipinnadas. Flores rosadas o blancas agrupadas en racimos.",
+    traditionalNames: [
+      "Cacahuananche (Náhuatl)",
+      "Madre cacao",
+      "Madrecacao",
+      "Cocuite",
+      "Matarratón",
+      "Madero negro"
+    ],
+    characteristics: "Árbol caducifolio de la familia Fabaceae de 5-12 metros de altura. Tronco recto con corteza lisa de color gris claro a oscuro que se desprende en placas delgadas. Hojas compuestas imparipinnadas de 15-30 cm con 7-17 foliolos ovalados de 4-7 cm. Flores papilionáceas de color rosado, lila o blanco pálido, aromáticas, agrupadas en racimos de 10-30 cm de longitud que aparecen antes o junto con las hojas nuevas. Frutos en vainas aplanadas de 10-15 cm con 4-10 semillas planas. Madera resistente y duradera. Sistema radicular profundo y nitrogenante que enriquece el suelo. Resistente a la sequía y se regenera fácilmente por estacas.",
     traditionalUse: "Utilizado tradicionalmente para tratar afecciones de la piel, heridas, quemaduras, infecciones cutáneas e inflamaciones. La corteza y hojas tienen propiedades curativas.",
     preparation: [
       "Decocción: corteza hervida para lavado de heridas y úlceras",
@@ -181,6 +200,10 @@ export const plants: Plant[] = [
       "Infusión: corteza en agua caliente como antiinflamatorio"
     ],
     location: "Común en cercas vivas y terrenos de Tabasco: Centro, Cárdenas, Cunduacán y todos los municipios",
+    mapCoordinates: {
+      latitude: 18.0378,
+      longitude: -93.1022
+    },
     scientificValidation: {
       authors: "Ríos-Hernández M, et al.",
       journal: "Journal of Ethnopharmacology",
@@ -195,7 +218,15 @@ export const plants: Plant[] = [
     name: "Cuijinicuil",
     scientificName: "Inga edulis",
     image: cuijinicuil,
-    characteristics: "Árbol de 8-15 metros con hojas compuestas y vainas largas que contienen semillas comestibles envueltas en pulpa blanca dulce. Flores blancas aromáticas.",
+    traditionalNames: [
+      "Cuixnicuil (Náhuatl)",
+      "Guaba",
+      "Pacay",
+      "Guamo",
+      "Chalum (Maya)",
+      "Inga"
+    ],
+    characteristics: "Árbol perenne de la familia Fabaceae de 8-15 metros de altura, con copa amplia y densa. Tronco cilíndrico con corteza gris lisa a ligeramente rugosa. Hojas compuestas paripinnadas de 25-35 cm con 4-6 pares de foliolos elípticos grandes de 8-15 cm, con glándulas nectaríferas circulares entre los foliolos. Flores blancas a crema, tubulares con numerosos estambres largos (3-4 cm), agrupadas en racimos axilares. Frutos en vainas cilíndricas largas de 30-100 cm, ligeramente aplanadas y acanaladas longitudinalmente, verdes que se oscurecen al madurar. Semillas grandes (2-3 cm) envueltas en pulpa blanca algodonosa, dulce y comestible, rica en azúcares naturales. Árbol nitrogenante que mejora la fertilidad del suelo.",
     traditionalUse: "La corteza se usa para tratar diarrea y disentería. Las semillas y pulpa son nutritivas. Las hojas se emplean para aliviar inflamaciones.",
     preparation: [
       "Decocción: corteza hervida para tratar diarrea",
@@ -203,6 +234,10 @@ export const plants: Plant[] = [
       "Cataplasma: hojas machacadas aplicadas en zonas inflamadas"
     ],
     location: "Presente en zonas tropicales de Tabasco: Teapa, Tacotalpa y Huimanguillo",
+    mapCoordinates: {
+      latitude: 17.5539,
+      longitude: -92.9491
+    },
     scientificValidation: {
       authors: "Gallegos-García AJ, et al.",
       journal: "Plants",
@@ -217,7 +252,15 @@ export const plants: Plant[] = [
     name: "Cundeamor",
     scientificName: "Momordica charantia",
     image: cundeamor,
-    characteristics: "Planta trepadora herbácea con hojas lobuladas y frutos alargados de superficie verrugosa que se tornan amarillo-naranja al madurar.",
+    traditionalNames: [
+      "Melón amargo",
+      "Sorosí (Maya)",
+      "Balsamina",
+      "Achochol",
+      "Sorosi",
+      "Pera balsámica"
+    ],
+    characteristics: "Planta trepadora herbácea anual de la familia Cucurbitaceae con tallos angulosos de hasta 5 metros que se sostienen mediante zarcillos espirales. Hojas alternas, palmadas, profundamente lobuladas (5-7 lóbulos) de 4-12 cm de diámetro con márgenes dentados. Flores amarillas unisexuales solitarias de 1.5-2 cm. Frutos oblongos fusiformes de 8-25 cm con superficie distintivamente verrugosa y tuberculada, verdes inmaduros que se tornan amarillo-naranja al madurar, dehiscentes que exponen semillas aplanadas cubiertas con arilo rojo. Sabor amargo característico debido a la momordicina. Planta rica en vitamina C, hierro y compuestos bioactivos como charantina, polipéptido-P y vicina. Crece vigorosamente en climas cálidos.",
     traditionalUse: "Reconocida por sus propiedades antidiabéticas, también se usa para parásitos intestinales, afecciones de la piel y como depurativo de la sangre.",
     preparation: [
       "Infusión: 2-3 hojas en 1 taza de agua para controlar diabetes",
@@ -225,6 +268,10 @@ export const plants: Plant[] = [
       "Decocción: hojas hervidas para tratar parásitos intestinales"
     ],
     location: "Crece silvestre y cultivado en patios de Tabasco: Centro, Cárdenas y Comalcalco",
+    mapCoordinates: {
+      latitude: 18.0115,
+      longitude: -93.3924
+    },
     scientificValidation: {
       authors: "Joseph B, Jini D",
       journal: "Asian Pacific Journal of Tropical Disease",
@@ -254,7 +301,14 @@ export const plants: Plant[] = [
     name: "Hoja de araña",
     scientificName: "Acalypha arvensis",
     image: hojaArana,
-    characteristics: "Planta herbácea perenne de la familia Euphorbiaceae, utilizada desde hace siglos en la medicina tradicional. Presenta hojas alternas y flores pequeñas agrupadas en espigas.",
+    traditionalNames: [
+      "Yerba del cáncer",
+      "Hierba del cáncer",
+      "Acalifa",
+      "Hierba de araña",
+      "Mercurial silvestre"
+    ],
+    characteristics: "Planta herbácea perenne de la familia Euphorbiaceae de 20-80 cm de altura, muy ramificada desde la base. Tallos erectos o ascendentes, cilíndricos y pubescentes. Hojas alternas, ovadas a rómbicas de 2-6 cm, con bordes serrados, pecioladas, de textura suave. Flores pequeñas unisexuales dispuestas en espigas axilares delgadas de color verde amarillento. Las flores femeninas forman estructuras colgantes características. Frutos en cápsulas pequeñas de 1.5 mm. Raíz pivotante. Planta rica en elagitaninos, especialmente corilagina, además de flavonoides y compuestos fenólicos. Crece como maleza en terrenos alterados, orillas de caminos y cultivos. Alta capacidad de reproducción y dispersión.",
     traditionalUse: "Utilizada tradicionalmente para tratar enfermedades infecciosas, inflamaciones, heridas y como antibacteriano natural. Es apreciada en la medicina popular de Tabasco por sus propiedades curativas.",
     preparation: [
       "Extracto etanólico: maceración de partes aéreas de la planta para uso antibacteriano",
@@ -262,6 +316,10 @@ export const plants: Plant[] = [
       "Cataplasma: hojas machacadas aplicadas sobre heridas e inflamaciones"
     ],
     location: "Se encuentra en zonas tropicales de Tabasco, común en terrenos cultivados y áreas silvestres de todos los municipios",
+    mapCoordinates: {
+      latitude: 17.8409,
+      longitude: -92.6189
+    },
     scientificValidation: {
       authors: "Ble-González EA, Gómez-Rivera A, Zamilpa A, López-Rodríguez R, Lobato-García CE, Álvarez-Fitz P, Gutierrez-Roman AS, Perez-García MD, Bugarin A, González-Cortazar M",
       journal: "Plants",
@@ -288,7 +346,13 @@ export const plants: Plant[] = [
     name: "Hoja de murciélago",
     scientificName: "Passiflora coriacea",
     image: hojaMurcielago,
-    characteristics: "Planta trepadora de la familia Passifloraceae con hojas distintivas y flores características de las pasionarias. Crece en zonas tropicales húmedas.",
+    traditionalNames: [
+      "Pasionaria de monte",
+      "Granadilla de murciélago",
+      "Flor de pasión silvestre",
+      "Granadilla cimarrona"
+    ],
+    characteristics: "Planta trepadora perenne de la familia Passifloraceae con tallos cilíndricos leñosos de hasta 10 metros. Hojas alternas, coriáceas (de ahí su nombre científico), bilobadas con forma característica que recuerda alas de murciélago, de 8-15 cm de longitud, verde oscuro brillante en el haz y más pálidas en el envés. Zarcillos axilares simples para trepar. Flores solitarias axilares de 4-6 cm de diámetro, verdosas a amarillentas con corona de filamentos morados o blancos, estructura típica de las pasionarias. Frutos ovoides carnosos de 3-5 cm, verdes que maduran a amarillo-anaranjado, comestibles con pulpa dulce-ácida. Rica en flavonoides, alcaloides harmánicos y compuestos fenólicos con propiedades medicinales. Crece en bosques húmedos y zonas sombreadas.",
     traditionalUse: "Empleada para tratar problemas respiratorios, tos, asma, fiebre y como antiinflamatorio. También se usa para afecciones nerviosas y como neuroprotector.",
     preparation: [
       "Infusión: 5-7 hojas en 1 litro de agua para problemas respiratorios",
@@ -296,6 +360,10 @@ export const plants: Plant[] = [
       "Jarabe: infusión concentrada con miel para tos persistente"
     ],
     location: "Se encuentra en zonas sombreadas y húmedas de Tabasco: Teapa, Tacotalpa y Macuspana",
+    mapCoordinates: {
+      latitude: 17.5508,
+      longitude: -92.9503
+    },
     scientificValidation: {
       authors: "Castolo-Sanchez S, et al.",
       journal: "Pharmaceuticals",
@@ -310,7 +378,15 @@ export const plants: Plant[] = [
     name: "Maguey Morado",
     scientificName: "Tradescantia spathacea",
     image: magueyMorado,
-    characteristics: "Planta suculenta con hojas largas, lanceoladas, verdes en la parte superior y púrpura intenso en el envés. Flores pequeñas blancas.",
+    traditionalNames: [
+      "Maguey morado",
+      "Espadaña",
+      "Cuna de Moisés",
+      "Hierba del golpe",
+      "Planta de ostra",
+      "Barquito de Moisés"
+    ],
+    characteristics: "Planta herbácea perenne suculenta de la familia Commelinaceae de 20-40 cm de altura. Tallos cortos, carnosos, de crecimiento rosetado. Hojas basales lanceoladas linear-espatuladas de 15-35 cm de largo por 4-7 cm de ancho, rígidas, carnosas, dispuestas en espiral densa. Haz verde oscuro brillante y envés de color púrpura intenso característico debido a antocianinas. Flores pequeñas blancas de tres pétalos agrupadas en inflorescencias protegidas por brácteas en forma de bote o cuna de color púrpura en la base de la planta. Raíces fibrosas superficiales. Savia mucilaginosa transparente con propiedades medicinales. Resistente a la sequía y de fácil propagación vegetativa. Crece en lugares sombreados y húmedos.",
     traditionalUse: "Utilizada para afecciones respiratorias, tos, bronquitis, problemas digestivos y como antiinflamatorio. También para heridas y quemaduras.",
     preparation: [
       "Jarabe: hojas cocidas con miel para tos y bronquitis",
@@ -318,6 +394,10 @@ export const plants: Plant[] = [
       "Cataplasma: hojas machacadas aplicadas sobre heridas para cicatrizar"
     ],
     location: "Cultivada ampliamente en jardines y patios de Tabasco, especialmente en Centro, Paraíso y Cárdenas",
+    mapCoordinates: {
+      latitude: 18.3925,
+      longitude: -93.1430
+    },
     scientificValidation: {
       authors: "Pérez-Nájera V, et al.",
       journal: "Pharmaceutical Biology",
@@ -347,7 +427,15 @@ export const plants: Plant[] = [
     name: "Muicle",
     scientificName: "Justicia spicigera",
     image: muicle,
-    characteristics: "Arbusto de 1-2 metros con hojas ovaladas y flores tubulares de color naranja-rojizo intenso agrupadas en espigas terminales.",
+    traditionalNames: [
+      "Mohuite (Náhuatl)",
+      "Añil de Jalisco",
+      "Hierba de la virgen",
+      "Trompetilla",
+      "Muitle",
+      "Ych-kaan (Maya - hierba preciosa)"
+    ],
+    characteristics: "Arbusto perenne de la familia Acanthaceae de 1-2 metros de altura, muy ramificado. Tallos cuadrangulares ligeramente pubescentes. Hojas simples opuestas, ovaladas a elípticas de 5-12 cm de largo por 2-5 cm de ancho, con ápice agudo y base cuneada, verde oscuro en el haz. Flores tubulares llamativas de color naranja-rojizo a rojo intenso de 3-4 cm de longitud, bilabiadas, agrupadas en densas espigas terminales erectas de 10-20 cm. Florece abundantemente casi todo el año. Frutos en cápsulas pequeñas. Planta rica en antraquinonas, flavonoides, taninos y compuestos fenólicos. Las hojas tiñen el agua de color azul-morado al hervirlas. Crece en climas cálidos y templados.",
     traditionalUse: "Reconocida para purificar la sangre, tratar anemia, regular menstruación, controlar diabetes y como antiinflamatorio. También para problemas digestivos.",
     preparation: [
       "Infusión: 5-7 hojas en 1 litro de agua para purificar sangre y anemia",
@@ -355,6 +443,10 @@ export const plants: Plant[] = [
       "Té: hojas secas para controlar niveles de glucosa"
     ],
     location: "Común en huertos medicinales de Tabasco: Centro, Cunduacán y Nacajuca",
+    mapCoordinates: {
+      latitude: 18.0700,
+      longitude: -93.0900
+    },
     scientificValidation: {
       authors: "Andrade-Cetto A, Heinrich M",
       journal: "Journal of Ethnopharmacology",
@@ -369,7 +461,15 @@ export const plants: Plant[] = [
     name: "Oreganón",
     scientificName: "Plectranthus amboinicus",
     image: oreganon,
-    characteristics: "Planta herbácea suculenta aromática de 30-90 cm con hojas gruesas, carnosas, ovaladas y pubescentes. Aroma intenso similar al orégano.",
+    traditionalNames: [
+      "Orégano francés",
+      "Orégano cubano",
+      "Tomillo francés",
+      "Orégano orejón",
+      "Borraja",
+      "Menta mexicana"
+    ],
+    characteristics: "Planta herbácea suculenta perenne de la familia Lamiaceae de 30-90 cm de altura. Tallos carnosos cuadrangulares, erectos o ascendentes, pubescentes. Hojas opuestas grandes, gruesas, carnosas, anchamente ovadas de 4-10 cm, con margen crenado-dentado, muy aromáticas, cubiertas de pelos finos y glandulares que producen aceites esenciales. Color verde grisáceo. Inflorescencias en espigas terminales erectas con flores pequeñas bilabiadas de color blanco, rosado o morado pálido. Aroma intenso característico similar al orégano y tomillo debido a su alto contenido de timol y carvacrol. Raíces superficiales fibrosas. Se propaga fácilmente por esquejes. Crece bien en climas cálidos.",
     traditionalUse: "Ampliamente usado para afecciones respiratorias, tos, asma, bronquitis, problemas digestivos y como expectorante. También para dolor de oído.",
     preparation: [
       "Jarabe: hojas licuadas con miel para tos y bronquitis",
@@ -377,6 +477,10 @@ export const plants: Plant[] = [
       "Gotas: jugo de hojas frescas tibio en el oído para dolor"
     ],
     location: "Cultivada en patios y jardines de todo Tabasco, especialmente en zonas urbanas y rurales de todos los municipios",
+    mapCoordinates: {
+      latitude: 17.9892,
+      longitude: -92.9475
+    },
     scientificValidation: {
       authors: "Arumugam G, et al.",
       journal: "Pharmacognosy Reviews",
@@ -404,7 +508,15 @@ export const plants: Plant[] = [
     name: "Palo tinto",
     scientificName: "Haematoxylum campechianum L.",
     image: paloTinto,
-    characteristics: "Árbol espinoso de la familia Fabaceae de 6-15 metros de altura, con tronco retorcido y corteza oscura. Madera con color rojizo característico. Flores amarillas pequeñas agrupadas en racimos.",
+    traditionalNames: [
+      "Palo de Campeche",
+      "Palo de tinte",
+      "Ek (Maya - negro/oscuro)",
+      "Campeche",
+      "Palo Brasil",
+      "Tinto"
+    ],
+    characteristics: "Árbol espinoso de la familia Fabaceae de 6-15 metros de altura. Tronco retorcido irregular con corteza gris oscura a negra, profundamente fisurada. Ramas con espinas cortas y agudas. Hojas compuestas bipinnadas de 8-15 cm con 3-4 pares de pinnas y numerosos foliolos pequeños oblongos de 8-12 mm. Flores amarillas fragantes de 1-1.5 cm agrupadas en racimos axilares y terminales. Frutos en vainas aplanadas oblongas de 3-5 cm que se abren al madurar liberando 1-2 semillas. Madera extremadamente dura y densa con duramen de color rojizo intenso que contiene hematoxilina, compuesto que produce tinte negro-azul. Históricamente muy valorado en la industria textil. Resistente a la sequía y crece en suelos calizos.",
     traditionalUse: "Utilizado tradicionalmente para tratar diarrea, disentería, problemas digestivos y como astringente. La madera y corteza tienen propiedades medicinales. También usado históricamente como tinte natural.",
     preparation: [
       "Decocción: corteza hervida para tratar diarrea y disentería",
@@ -412,6 +524,10 @@ export const plants: Plant[] = [
       "Té astringente: corteza en agua caliente para afecciones intestinales"
     ],
     location: "Se encuentra en zonas costeras y selvas bajas de Tabasco: Paraíso, Comalcalco, Cárdenas y Huimanguillo",
+    mapCoordinates: {
+      latitude: 18.4080,
+      longitude: -93.2045
+    },
     scientificValidation: {
       authors: "Badrie N, et al.",
       journal: "Pharmacognosy Reviews",
@@ -426,7 +542,15 @@ export const plants: Plant[] = [
     name: "Papaloquelite",
     scientificName: "Porophyllum ruderale",
     image: papaloquelite,
-    characteristics: "Hierba anual aromática de 40-80 cm con hojas delgadas, alargadas y flores pequeñas púrpuras. Aroma fuerte y característico.",
+    traditionalNames: [
+      "Pápaloquelitl (Náhuatl - hierba mariposa)",
+      "Quiriquiña",
+      "Chepiche",
+      "Yerba porosa",
+      "Cilantro cimarrón",
+      "Pepicha"
+    ],
+    characteristics: "Hierba anual erecta de la familia Asteraceae de 40-80 cm de altura. Tallo cilíndrico ramificado de color verde glauco con tonos púrpuras. Hojas simples alternas, linear-lanceoladas a oblanceoladas de 3-8 cm de largo por 0.5-2 cm de ancho, sésiles, con glándulas translúcidas evidentes que producen aceites esenciales aromáticos. Margen entero o ligeramente dentado. Flores pequeñas tubulares de color púrpura agrupadas en capítulos cilíndricos terminales de 1-2 cm rodeados por brácteas. Aroma fuerte, penetrante y característico descrito como cítrico-herbal. Semillas pequeñas alargadas con vilano plumoso. Rica en compuestos volátiles como terpenos. Crece como ruderal en terrenos alterados. Planta comestible muy apreciada en la gastronomía mexicana.",
     traditionalUse: "Utilizada en gastronomía tradicional y como planta medicinal para problemas digestivos, reducir presión arterial, aliviar dolores de estómago y protección renal.",
     preparation: [
       "Infusión: 5-7 hojas frescas en 1 taza de agua para digestión",
@@ -434,6 +558,10 @@ export const plants: Plant[] = [
       "Té: hojas secas para reducir presión arterial"
     ],
     location: "Crece silvestre en terrenos de Tabasco y se cultiva en huertos de Centro, Cárdenas y Huimanguillo",
+    mapCoordinates: {
+      latitude: 17.9892,
+      longitude: -93.1281
+    },
     scientificValidation: {
       authors: "Vázquez-Atanacio MJ, et al.",
       journal: "Plants",
