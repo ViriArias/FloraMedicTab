@@ -204,7 +204,7 @@ export const plants: Plant[] = [
       longitude: -93.1022
     },
     scientificValidation: {
-      authors: "von Son-de Fernex E, Alonso-Díaz MA, Valles-de la Mora B, et al.",
+      authors: "von Son-de Fernex E, Alonso-Díaz MA, Valles-de la Mora B, Mendoza-de Gives P, González-Cortazar M, Zamilpa A",
       journal: "Experimental Parasitology",
       year: 2017,
       doi: "10.1016/j.exppara.2017.04.013",
