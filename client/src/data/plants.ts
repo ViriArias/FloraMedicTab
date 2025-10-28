@@ -8,7 +8,7 @@ import hojaMurcielago from "@assets/HOJA DE MURCIELAGO_1760303433195.jpeg";
 import magueyMorado from "@assets/maguey morado_1760303566229.jpeg";
 import muicle from "@assets/MUICLE_1760303653020.jpg";
 import oreganon from "@assets/OREGANON_1760303724033.jpeg";
-import paloTinto from "@assets/stock_images/haematoxylum_campech_2daeebe5.jpg";
+import paloTinto from "@assets/palotinto_1761616773385.webp";
 import papaloquelite from "@assets/PAPALOQUELITE_1760303759788.jpg";
 
 import hojaAranaGal1 from "@assets/hoja de araña_1760304655835.jpeg";
