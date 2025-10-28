@@ -170,40 +170,6 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
 
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <MapPin className="h-5 w-5 text-primary" />
-              <h3 className="font-semibold text-xl">Ubicación Geográfica</h3>
-            </div>
-            <p className="text-muted-foreground mb-4" data-testid="text-location">
-              {plant.location}
-            </p>
-            {plant.mapCoordinates && (
-              <div className="rounded-lg overflow-hidden border border-border mt-4">
-                <iframe
-                  width="100%"
-                  height="300"
-                  style={{ border: 0 }}
-                  loading="lazy"
-                  src={`https://www.openstreetmap.org/export/embed.html?bbox=${plant.mapCoordinates.longitude - 0.5},${plant.mapCoordinates.latitude - 0.3},${plant.mapCoordinates.longitude + 0.5},${plant.mapCoordinates.latitude + 0.3}&layer=mapnik&marker=${plant.mapCoordinates.latitude},${plant.mapCoordinates.longitude}`}
-                  data-testid="map-location"
-                />
-                <div className="text-xs text-muted-foreground text-center py-2 bg-muted/30">
-                  <a 
-                    href={`https://www.openstreetmap.org/?mlat=${plant.mapCoordinates.latitude}&mlon=${plant.mapCoordinates.longitude}#map=10/${plant.mapCoordinates.latitude}/${plant.mapCoordinates.longitude}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:text-primary transition-colors"
-                  >
-                    Ver mapa más grande en OpenStreetMap
-                  </a>
-                </div>
-              </div>
-            )}
-          </div>
-
-          <Separator />
-
-          <div>
-            <div className="flex items-center gap-2 mb-3">
               <FileText className="h-5 w-5 text-primary" />
               <h3 className="font-semibold text-xl">Validación Científica</h3>
             </div>
@@ -297,6 +263,40 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
               </div>
             </>
           )}
+
+          <Separator />
+
+          <div>
+            <div className="flex items-center gap-2 mb-3">
+              <MapPin className="h-5 w-5 text-primary" />
+              <h3 className="font-semibold text-xl">Ubicación Geográfica</h3>
+            </div>
+            <p className="text-muted-foreground mb-4" data-testid="text-location">
+              {plant.location}
+            </p>
+            {plant.mapCoordinates && (
+              <div className="rounded-lg overflow-hidden border border-border mt-4">
+                <iframe
+                  width="100%"
+                  height="300"
+                  style={{ border: 0 }}
+                  loading="lazy"
+                  src={`https://www.openstreetmap.org/export/embed.html?bbox=${plant.mapCoordinates.longitude - 0.5},${plant.mapCoordinates.latitude - 0.3},${plant.mapCoordinates.longitude + 0.5},${plant.mapCoordinates.latitude + 0.3}&layer=mapnik&marker=${plant.mapCoordinates.latitude},${plant.mapCoordinates.longitude}`}
+                  data-testid="map-location"
+                />
+                <div className="text-xs text-muted-foreground text-center py-2 bg-muted/30">
+                  <a 
+                    href={`https://www.openstreetmap.org/?mlat=${plant.mapCoordinates.latitude}&mlon=${plant.mapCoordinates.longitude}#map=10/${plant.mapCoordinates.latitude}/${plant.mapCoordinates.longitude}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-primary transition-colors"
+                  >
+                    Ver mapa más grande en OpenStreetMap
+                  </a>
+                </div>
+              </div>
+            )}
+          </div>
         </div>
       </DialogContent>
       </Dialog>
