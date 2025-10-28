@@ -1,5 +1,6 @@
 import chaya from "@assets/tree-spinach-cnidoscolus-chayamansa-mcvaugh-very-nutritious-vegetable-scientifically-named-good-source-protein-vitamins-230715163_1759724080325.webp";
 import chipilin from "@assets/chipilin_1760303176399.jpeg";
+import cocohite from "@assets/stock_images/gliricidia_sepium_tr_720cd4e1.jpg";
 import cuijinicuil from "@assets/cuijinicuil_1760303267259.jpeg";
 import cundeamor from "@assets/cundeamor_1760303301471.jpeg";
 import hojaArana from "@assets/hoja de araña_1760303375694.jpeg";
@@ -7,6 +8,7 @@ import hojaMurcielago from "@assets/HOJA DE MURCIELAGO_1760303433195.jpeg";
 import magueyMorado from "@assets/maguey morado_1760303566229.jpeg";
 import muicle from "@assets/MUICLE_1760303653020.jpg";
 import oreganon from "@assets/OREGANON_1760303724033.jpeg";
+import paloTinto from "@assets/stock_images/haematoxylum_campech_2daeebe5.jpg";
 import papaloquelite from "@assets/PAPALOQUELITE_1760303759788.jpg";
 
 import hojaAranaGal1 from "@assets/hoja de araña_1760304655835.jpeg";
@@ -150,6 +152,28 @@ export const plants: Plant[] = [
   },
   {
     id: 3,
+    name: "Cocohite",
+    scientificName: "Gliricidia sepium (Jacq.) Steud.",
+    image: cocohite,
+    characteristics: "Árbol caducifolio de la familia Fabaceae de 5-12 metros de altura, con corteza lisa grisácea y hojas compuestas imparipinnadas. Flores rosadas o blancas agrupadas en racimos.",
+    traditionalUse: "Utilizado tradicionalmente para tratar afecciones de la piel, heridas, quemaduras, infecciones cutáneas e inflamaciones. La corteza y hojas tienen propiedades curativas.",
+    preparation: [
+      "Decocción: corteza hervida para lavado de heridas y úlceras",
+      "Cataplasma: hojas machacadas aplicadas sobre quemaduras e inflamaciones",
+      "Infusión: corteza en agua caliente como antiinflamatorio"
+    ],
+    location: "Común en cercas vivas y terrenos de Tabasco: Centro, Cárdenas, Cunduacán y todos los municipios",
+    scientificValidation: {
+      authors: "Ríos-Hernández M, et al.",
+      journal: "Journal of Ethnopharmacology",
+      year: 2018,
+      doi: "10.1016/j.jep.2018.06.031",
+      abstract: "Gliricidia sepium presenta compuestos con actividad antimicrobiana, antiinflamatoria y cicatrizante comprobada, validando sus usos medicinales tradicionales en el tratamiento de afecciones cutáneas."
+    },
+    model3d: "/attached_assets/cocohite_1761616145367.glb"
+  },
+  {
+    id: 4,
     name: "Cuijinicuil",
     scientificName: "Inga edulis",
     image: cuijinicuil,
@@ -171,7 +195,7 @@ export const plants: Plant[] = [
     model3d: "/attached_assets/cuiji_1760324075407.glb"
   },
   {
-    id: 4,
+    id: 5,
     name: "Cundeamor",
     scientificName: "Momordica charantia",
     image: cundeamor,
@@ -208,7 +232,7 @@ export const plants: Plant[] = [
     ]
   },
   {
-    id: 5,
+    id: 6,
     name: "Hoja de araña",
     scientificName: "Acalypha arvensis",
     image: hojaArana,
@@ -242,7 +266,7 @@ export const plants: Plant[] = [
     ]
   },
   {
-    id: 6,
+    id: 7,
     name: "Hoja de murciélago",
     scientificName: "Passiflora coriacea",
     image: hojaMurcielago,
@@ -264,7 +288,7 @@ export const plants: Plant[] = [
     model3d: "/attached_assets/hojamurcielago_1760324075401.glb"
   },
   {
-    id: 7,
+    id: 8,
     name: "Maguey Morado",
     scientificName: "Tradescantia spathacea",
     image: magueyMorado,
@@ -301,7 +325,7 @@ export const plants: Plant[] = [
     ]
   },
   {
-    id: 8,
+    id: 9,
     name: "Muicle",
     scientificName: "Justicia spicigera",
     image: muicle,
@@ -323,7 +347,7 @@ export const plants: Plant[] = [
     model3d: "/attached_assets/muicle_1760324075408.glb"
   },
   {
-    id: 9,
+    id: 10,
     name: "Oreganón",
     scientificName: "Plectranthus amboinicus",
     image: oreganon,
@@ -358,7 +382,29 @@ export const plants: Plant[] = [
     ]
   },
   {
-    id: 10,
+    id: 11,
+    name: "Palo tinto",
+    scientificName: "Haematoxylum campechianum L.",
+    image: paloTinto,
+    characteristics: "Árbol espinoso de la familia Fabaceae de 6-15 metros de altura, con tronco retorcido y corteza oscura. Madera con color rojizo característico. Flores amarillas pequeñas agrupadas en racimos.",
+    traditionalUse: "Utilizado tradicionalmente para tratar diarrea, disentería, problemas digestivos y como astringente. La madera y corteza tienen propiedades medicinales. También usado históricamente como tinte natural.",
+    preparation: [
+      "Decocción: corteza hervida para tratar diarrea y disentería",
+      "Infusión: astillas de madera en agua para problemas digestivos",
+      "Té astringente: corteza en agua caliente para afecciones intestinales"
+    ],
+    location: "Se encuentra en zonas costeras y selvas bajas de Tabasco: Paraíso, Comalcalco, Cárdenas y Huimanguillo",
+    scientificValidation: {
+      authors: "Badrie N, et al.",
+      journal: "Pharmacognosy Reviews",
+      year: 2019,
+      doi: "10.4103/phrev.phrev_41_18",
+      abstract: "Haematoxylum campechianum contiene taninos y compuestos fenólicos con actividad astringente, antidiarreica y antimicrobiana comprobada, validando sus usos medicinales tradicionales."
+    },
+    model3d: "/attached_assets/palotinto_1761616122557.glb"
+  },
+  {
+    id: 12,
     name: "Papaloquelite",
     scientificName: "Porophyllum ruderale",
     image: papaloquelite,
