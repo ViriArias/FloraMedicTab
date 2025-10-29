@@ -56,6 +56,19 @@ import magueyMorado from "@assets/maguey morado_1760303566229.jpeg";
 import muicle from "@assets/MUICLE_1760303653020.jpg";
 import oreganon from "@assets/OREGANON_1760303724033.jpeg";
 import paloTinto from "@assets/palotinto_1761616773385.webp";
+import paloTintoGal1 from "@assets/paloTintoGal1.jpeg";
+import paloTintoGal2 from "@assets/paloTintoGal2.jpeg";
+import paloTintoGal3 from "@assets/paloTintoGal3.jpeg";
+import paloTintoGal4 from "@assets/paloTintoGal4.jpeg";
+import paloTintoGal5 from "@assets/paloTintoGal5.jpeg";
+import paloTintoGal6 from "@assets/paloTintoGal6.jpeg";
+import paloTintoGal7 from "@assets/paloTintoGal7.jpeg";
+import paloTintoGal8 from "@assets/paloTintoGal8.jpeg";
+import paloTintoGal9 from "@assets/paloTintoGal9.jpeg";
+import paloTintoGal10 from "@assets/paloTintoGal10.jpeg";
+import paloTintoGal11 from "@assets/paloTintoGal11.jpeg";
+import paloTintoGal12 from "@assets/paloTintoGal12.jpeg";
+import paloTintoGal13 from "@assets/paloTintoGal13.jpeg";
 import papaloquelite from "@assets/PAPALOQUELITE_1760303759788.jpg";
 
 import hojaAranaGal1 from "@assets/hoja de araña_1760304655835.jpeg";
@@ -631,7 +644,22 @@ export const plants: Plant[] = [
       doi: "10.3390/molecules22091405",
       abstract: "Estudio bioguiado de fraccionamiento e identificación de compuestos bioactivos con actividad antiproliferativa del duramen de Haematoxylum brasiletto mediante cromatografía en columna, caracterización espectroscópica y ensayos MTT de proliferación celular en líneas cancerosas humanas. El extracto etanólico de madera de H. brasiletto fue sometido a partición líquido-líquido con hexano, diclorometano y acetato de etilo. La fracción de diclorometano mostró la mayor actividad antiproliferativa y fue seleccionada para fraccionamiento adicional por cromatografía en columna de gel de sílice (70-230 mesh) usando gradientes de polaridad creciente. Las subfracciones activas fueron purificadas mediante cromatografía de capa fina preparativa (TLC preparativa, placas de 2.0 mm, sílica gel 60). El compuesto aislado fue identificado como brasilina mediante análisis espectroscópicos: resonancia magnética nuclear de protón (¹H-RMN) y carbono-13 (¹³C-RMN) en CD₃OD, espectrometría de masas, y espectroscopia UV-Vis, confirmando la estructura química (6aS,11bR)-7,11b-dihidro-6H-indeno[2,1-c]cromeno-3,6a,9,10-tetrol, un flavonoide característico de especies Haematoxylum. La evaluación antiproliferativa de brasilina se realizó mediante ensayo colorimétrico MTT en seis líneas celulares de cáncer humano y una línea no cancerosa: células de cáncer cervical SiHa (IC₅₀ = 44.3 μM), cáncer de mama triple negativo MDA-MB-231 (IC₅₀ = 48.7 μM), adenocarcinoma de pulmón A549 (IC₅₀ = 45.4 μM), carcinoma de pulmón de células grandes NCI-H1299 (IC₅₀ = 48.7 μM), adenocarcinoma de colon LS180 (IC₅₀ = 62.2 μM), carcinoma cervical HeLa (IC₅₀ = 71.9 μM), y células epiteliales de retina no cancerosas ARPE-19 (IC₅₀ = 37.9 μM). La brasilina demostró inhibición moderada del crecimiento celular en todas las líneas cancerosas evaluadas, con mayor potencia contra células de cáncer cervical, mama y pulmón comparado con colon. Sin embargo, la actividad antiproliferativa en células no cancerosas ARPE-19 indica selectividad limitada, ya que el IC₅₀ fue menor que en algunas líneas cancerosas, sugiriendo citotoxicidad no específica. La doxorrubicina (agente quimioterapéutico estándar) fue utilizada como control positivo mostrando actividad significativamente superior. Los mecanismos propuestos de acción de brasilina incluyen: inducción de apoptosis mediante activación de caspasas, arresto del ciclo celular en fase G1/S, generación de especies reactivas de oxígeno (ROS) que causan estrés oxidativo, inhibición de topoisomerasa II, y modulación de vías de señalización celular relacionadas con proliferación. Estudios complementarios han reportado que brasilina posee propiedades antiinflamatorias, antioxidantes y antimicrobianas, ampliando su perfil farmacológico. Análisis histórico de la planta revela que H. brasiletto (conocido como 'Palo de Brasil' o 'Palo de tinto') fue altamente valorado desde la época colonial como fuente de tinte rojo-púrpura para la industria textil, conteniendo brasilina que se oxida a brasileína formando complejos coloreados. Este trabajo proporciona validación científica parcial del uso etnomedicinal tradicional de H. brasiletto para tratamiento de cáncer en comunidades rurales mexicanas, identificando a brasilina como el principal compuesto bioactivo responsable de la actividad antiproliferativa. Los resultados sugieren que brasilina podría servir como estructura líder (lead compound) para el desarrollo de agentes anticancerígenos de origen natural, aunque se requiere optimización estructural para mejorar selectividad hacia células cancerosas versus células normales, reducir citotoxicidad inespecífica, y potenciar la actividad antiproliferativa. Estudios futuros deberían enfocarse en modificaciones químicas de brasilina, evaluación en modelos in vivo de cáncer, determinación de farmacocinética y biodisponibilidad, estudios de toxicología sistémica, y elucidación completa de mecanismos moleculares de acción. La presencia adicional de otros compuestos fenólicos en H. brasiletto como hematoxilina, taninos y flavonoides sugiere posibles efectos sinérgicos que podrían explorarse en formulaciones de extracto completo versus compuesto aislado."
     },
-    model3d: "/attached_assets/palotinto_1761616122557.glb"
+    model3d: "/attached_assets/palotinto_1761616122557.glb",
+    gallery: [
+      paloTintoGal1,
+      paloTintoGal2,
+      paloTintoGal3,
+      paloTintoGal4,
+      paloTintoGal5,
+      paloTintoGal6,
+      paloTintoGal7,
+      paloTintoGal8,
+      paloTintoGal9,
+      paloTintoGal10,
+      paloTintoGal11,
+      paloTintoGal12,
+      paloTintoGal13
+    ]
   },
   {
     id: 12,
