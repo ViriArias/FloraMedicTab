@@ -24,6 +24,12 @@ import cuijinicuilGal17 from "@assets/cuijinicuilGal17.jpeg";
 import cuijinicuilGal18 from "@assets/cuijinicuilGal18.jpeg";
 import cuijinicuilGal19 from "@assets/cuijinicuilGal19.jpeg";
 import cuijinicuilGal20 from "@assets/cuijinicuilGal20.jpeg";
+import cuijinicuilGal21 from "@assets/cuijinicuilGal21.jpeg";
+import cuijinicuilGal22 from "@assets/cuijinicuilGal22.jpeg";
+import cuijinicuilGal23 from "@assets/cuijinicuilGal23.jpeg";
+import cuijinicuilGal24 from "@assets/cuijinicuilGal24.jpeg";
+import cuijinicuilGal25 from "@assets/cuijinicuilGal25.jpeg";
+import cuijinicuilGal26 from "@assets/cuijinicuilGal26.jpeg";
 import hojaArana from "@assets/hoja de araña_1760303375694.jpeg";
 import hojaMurcielago from "@assets/HOJA DE MURCIELAGO_1760303433195.jpeg";
 import magueyMorado from "@assets/maguey morado_1760303566229.jpeg";
@@ -286,7 +292,13 @@ export const plants: Plant[] = [
       cuijinicuilGal17,
       cuijinicuilGal18,
       cuijinicuilGal19,
-      cuijinicuilGal20
+      cuijinicuilGal20,
+      cuijinicuilGal21,
+      cuijinicuilGal22,
+      cuijinicuilGal23,
+      cuijinicuilGal24,
+      cuijinicuilGal25,
+      cuijinicuilGal26
     ]
   },
   {
