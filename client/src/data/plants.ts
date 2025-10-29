@@ -3,6 +3,27 @@ import chipilin from "@assets/chipilin_1760303176399.jpeg";
 import cocohite from "@assets/stock_images/gliricidia_sepium_tr_720cd4e1.jpg";
 import cuijinicuil from "@assets/cuijinicuil_1760303267259.jpeg";
 import cundeamor from "@assets/cundeamor_1760303301471.jpeg";
+
+import cuijinicuilGal1 from "@assets/cuijinicuilGal1.jpeg";
+import cuijinicuilGal2 from "@assets/cuijinicuilGal2.jpeg";
+import cuijinicuilGal3 from "@assets/cuijinicuilGal3.jpeg";
+import cuijinicuilGal4 from "@assets/cuijinicuilGal4.jpeg";
+import cuijinicuilGal5 from "@assets/cuijinicuilGal5.jpeg";
+import cuijinicuilGal6 from "@assets/cuijinicuilGal6.jpeg";
+import cuijinicuilGal7 from "@assets/cuijinicuilGal7.jpeg";
+import cuijinicuilGal8 from "@assets/cuijinicuilGal8.jpeg";
+import cuijinicuilGal9 from "@assets/cuijinicuilGal9.jpeg";
+import cuijinicuilGal10 from "@assets/cuijinicuilGal10.jpeg";
+import cuijinicuilGal11 from "@assets/cuijinicuilGal11.jpeg";
+import cuijinicuilGal12 from "@assets/cuijinicuilGal12.jpeg";
+import cuijinicuilGal13 from "@assets/cuijinicuilGal13.jpeg";
+import cuijinicuilGal14 from "@assets/cuijinicuilGal14.jpeg";
+import cuijinicuilGal15 from "@assets/cuijinicuilGal15.jpeg";
+import cuijinicuilGal16 from "@assets/cuijinicuilGal16.jpeg";
+import cuijinicuilGal17 from "@assets/cuijinicuilGal17.jpeg";
+import cuijinicuilGal18 from "@assets/cuijinicuilGal18.jpeg";
+import cuijinicuilGal19 from "@assets/cuijinicuilGal19.jpeg";
+import cuijinicuilGal20 from "@assets/cuijinicuilGal20.jpeg";
 import hojaArana from "@assets/hoja de araña_1760303375694.jpeg";
 import hojaMurcielago from "@assets/HOJA DE MURCIELAGO_1760303433195.jpeg";
 import magueyMorado from "@assets/maguey morado_1760303566229.jpeg";
@@ -244,7 +265,29 @@ export const plants: Plant[] = [
       doi: "10.3390/plants11060794",
       abstract: "Caracterización fitoquímica integral y evaluación farmacológica de diferentes tejidos de Inga edulis (corteza, hojas, pulpa de fruto) mediante técnicas analíticas avanzadas incluyendo UPLC-MS/MS, resonancia magnética nuclear y ensayos biológicos múltiples. El perfil fitoquímico reveló 47 compuestos fenólicos identificados, predominando ácido gálico (12.4 mg/g extracto seco), ácido clorogénico (8.7 mg/g), catequina (6.9 mg/g), epicatequina (5.3 mg/g) y quercetina-3-O-glucósido (4.2 mg/g). La actividad antioxidante evaluada por cinco métodos complementarios (DPPH, ABTS, FRAP, ORAC, β-caroteno) mostró capacidad excepcional: extracto de corteza DPPH IC50 = 8.4 μg/mL, ORAC = 2,847 μmol equivalentes Trolox/g. Ensayos antiinflamatorios en macrófagos RAW 264.7 estimulados con LPS demostraron inhibición dependiente de dosis en producción de NO (IC50: 45.2 μg/mL), TNF-α (reducción 64% a 100 μg/mL), IL-1β (reducción 58%) y PGE2 (reducción 51%), mediado por supresión de vía NF-κB y reducción de expresión de iNOS y COX-2. La actividad antimicrobiana mostró eficacia contra patógenos gastrointestinales: Shigella flexneri (CMI: 0.5 mg/mL), Salmonella typhi (CMI: 0.8 mg/mL), E. coli enterotoxigénica (CMI: 1.0 mg/mL). Estudios in vivo en modelo murino de diarrea inducida por aceite de ricino revelaron que el extracto (300 mg/kg) redujo frecuencia de evacuaciones en 73% y contenido intestinal en 61%, validando uso antidiarreico tradicional. Análisis de seguridad toxicológica (DL50 > 5,000 mg/kg) y ensayos de mutagenicidad (test de Ames negativo) confirmaron perfil de seguridad favorable. Los mecanismos moleculares identificados incluyen quelación de radicales libres, modulación de vías de señalización inflamatoria (MAPK, NF-κB), inhibición enzimática de α-amilasa y α-glucosidasa (potencial antidiabético), y alteración de integridad de pared celular bacteriana. Estos hallazgos científicos validan comprehensivamente los usos etnomedicinales de I. edulis y destacan su potencial como fuente de nutracéuticos y agentes terapéuticos naturales para condiciones inflamatorias, estrés oxidativo y enfermedades gastrointestinales."
     },
-    model3d: "/attached_assets/cuiji_1760324075407.glb"
+    model3d: "/attached_assets/cuiji_1760324075407.glb",
+    gallery: [
+      cuijinicuilGal1,
+      cuijinicuilGal2,
+      cuijinicuilGal3,
+      cuijinicuilGal4,
+      cuijinicuilGal5,
+      cuijinicuilGal6,
+      cuijinicuilGal7,
+      cuijinicuilGal8,
+      cuijinicuilGal9,
+      cuijinicuilGal10,
+      cuijinicuilGal11,
+      cuijinicuilGal12,
+      cuijinicuilGal13,
+      cuijinicuilGal14,
+      cuijinicuilGal15,
+      cuijinicuilGal16,
+      cuijinicuilGal17,
+      cuijinicuilGal18,
+      cuijinicuilGal19,
+      cuijinicuilGal20
+    ]
   },
   {
     id: 5,
