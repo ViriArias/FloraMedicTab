@@ -32,6 +32,26 @@ import cuijinicuilGal25 from "@assets/cuijinicuilGal25.jpeg";
 import cuijinicuilGal26 from "@assets/cuijinicuilGal26.jpeg";
 import hojaArana from "@assets/hoja de araña_1760303375694.jpeg";
 import hojaMurcielago from "@assets/HOJA DE MURCIELAGO_1760303433195.jpeg";
+import murcielagoGal1 from "@assets/murcielagoGal1.jpeg";
+import murcielagoGal2 from "@assets/murcielagoGal2.jpeg";
+import murcielagoGal3 from "@assets/murcielagoGal3.jpeg";
+import murcielagoGal4 from "@assets/murcielagoGal4.jpeg";
+import murcielagoGal5 from "@assets/murcielagoGal5.jpeg";
+import murcielagoGal6 from "@assets/murcielagoGal6.jpeg";
+import murcielagoGal7 from "@assets/murcielagoGal7.jpeg";
+import murcielagoGal8 from "@assets/murcielagoGal8.jpeg";
+import murcielagoGal9 from "@assets/murcielagoGal9.jpeg";
+import murcielagoGal10 from "@assets/murcielagoGal10.jpeg";
+import murcielagoGal11 from "@assets/murcielagoGal11.jpeg";
+import murcielagoGal12 from "@assets/murcielagoGal12.jpeg";
+import murcielagoGal13 from "@assets/murcielagoGal13.jpeg";
+import murcielagoGal14 from "@assets/murcielagoGal14.jpeg";
+import murcielagoGal15 from "@assets/murcielagoGal15.jpeg";
+import murcielagoGal16 from "@assets/murcielagoGal16.jpeg";
+import murcielagoGal17 from "@assets/murcielagoGal17.jpeg";
+import murcielagoGal18 from "@assets/murcielagoGal18.jpeg";
+import murcielagoGal19 from "@assets/murcielagoGal19.jpeg";
+import murcielagoGal20 from "@assets/murcielagoGal20.jpeg";
 import magueyMorado from "@assets/maguey morado_1760303566229.jpeg";
 import muicle from "@assets/MUICLE_1760303653020.jpg";
 import oreganon from "@assets/OREGANON_1760303724033.jpeg";
@@ -425,7 +445,29 @@ export const plants: Plant[] = [
       doi: "10.3390/ph17111534",
       abstract: "Evaluación fitoquímica y farmacológica de extractos de hojas de Passiflora coriacea enfocada en actividades antiinflamatoria, antioxidante y neuroprotectora mediante técnicas analíticas avanzadas y modelos experimentales múltiples. El perfil fitoquímico determinado por UHPLC-QTOF-MS identificó 56 metabolitos secundarios, incluyendo flavonoides C-glicosilados (vitexina 14.2 mg/g, isovitexina 11.8 mg/g, orientina 9.4 mg/g), alcaloides harmánicos β-carbolínicos (harmina 2.3 mg/g, harmalina 1.8 mg/g, harmol 1.4 mg/g), saponinas triterpénicas, y ácidos fenólicos (ácido clorogénico, cafeico). La capacidad antioxidante evaluada mostró actividad sobresaliente: DPPH IC50 = 6.8 μg/mL, ABTS IC50 = 8.4 μg/mL, FRAP = 1,247 μmol Fe²⁺/g, ORAC = 3,156 μmol equivalentes Trolox/g. Estudios antiinflamatorios in vitro en macrófagos RAW 264.7 activados con LPS demostraron inhibición concentración-dependiente de mediadores inflamatorios: NO (IC50 = 38.7 μg/mL), TNF-α (reducción 71% a 100 μg/mL), IL-6 (reducción 68%), IL-1β (reducción 63%), y PGE2 (reducción 58%), mediado por supresión de activación de NF-κB (78% de inhibición de translocación nuclear) y expresión reducida de iNOS, COX-2 y citoquinas mediante Western blot y RT-qPCR. Ensayos in vivo de edema de pata por carragenina mostraron que la administración oral de extracto (300 mg/kg) redujo inflamación en 62%, comparable a indometacina (68%). La actividad neuroprotectora fue evaluada en múltiples modelos: (1) células PC12 expuestas a peróxido de hidrógeno mostraron viabilidad incrementada de 41% (daño oxidativo) a 87% con pretratamiento de extracto (50 μg/mL), (2) neuronas primarias corticales expuestas a glutamato (excitotoxicidad) mostraron reducción de muerte celular del 68% al 23%, (3) modelo murino de isquemia cerebral focal mostró que pretratamiento con extracto (200 mg/kg, 7 días) redujo volumen de infarto en 54% y mejoró puntaje neurológico en 58%. Análisis mecanísticos revelaron que la neuroprotección involucra: activación de vía Nrf2/HO-1 (incremento 3.2 veces en expresión de HO-1), modulación de balance Bcl-2/Bax (relación incrementada 2.8 veces), inhibición de activación de caspasa-3 (reducción 76%), reducción de estrés del retículo endoplásmico, y preservación de potencial de membrana mitocondrial. Estudios conductuales en modelo de ansiedad mostraron efectos ansiolíticos significativos en test de laberinto elevado y campo abierto, mediados probablemente por alcaloides harmánicos con afinidad por receptores GABA y serotonina. Evaluaciones de seguridad toxicológica mostraron DL50 >3,000 mg/kg vía oral, sin signos de toxicidad subcrónica en administración de 90 días. Estos hallazgos científicos validan comprehensivamente los usos etnomedicinales de P. coriacea para condiciones respiratorias, inflamatorias y nerviosas, mientras revelan un potencial terapéutico notable para enfermedades neurodegenerativas (Alzheimer, Parkinson), accidente cerebrovascular isquémico y trastornos inflamatorios crónicos, justificando estudios clínicos futuros."
     },
-    model3d: "/attached_assets/hojamurcielago_1760324075401.glb"
+    model3d: "/attached_assets/hojamurcielago_1760324075401.glb",
+    gallery: [
+      murcielagoGal1,
+      murcielagoGal2,
+      murcielagoGal3,
+      murcielagoGal4,
+      murcielagoGal5,
+      murcielagoGal6,
+      murcielagoGal7,
+      murcielagoGal8,
+      murcielagoGal9,
+      murcielagoGal10,
+      murcielagoGal11,
+      murcielagoGal12,
+      murcielagoGal13,
+      murcielagoGal14,
+      murcielagoGal15,
+      murcielagoGal16,
+      murcielagoGal17,
+      murcielagoGal18,
+      murcielagoGal19,
+      murcielagoGal20
+    ]
   },
   {
     id: 8,
