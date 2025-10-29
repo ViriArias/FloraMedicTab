@@ -70,6 +70,21 @@ import paloTintoGal11 from "@assets/paloTintoGal11.jpeg";
 import paloTintoGal12 from "@assets/paloTintoGal12.jpeg";
 import paloTintoGal13 from "@assets/paloTintoGal13.jpeg";
 import papaloquelite from "@assets/PAPALOQUELITE_1760303759788.jpg";
+import chipilinGal1 from "@assets/chipilinGal1.png";
+import chipilinGal2 from "@assets/chipilinGal2.jpeg";
+import chipilinGal3 from "@assets/chipilinGal3.jpeg";
+import chipilinGal4 from "@assets/chipilinGal4.jpeg";
+import chipilinGal5 from "@assets/chipilinGal5.jpeg";
+import chipilinGal6 from "@assets/chipilinGal6.jpeg";
+import chipilinGal7 from "@assets/chipilinGal7.jpeg";
+import chipilinGal8 from "@assets/chipilinGal8.jpeg";
+import chipilinGal9 from "@assets/chipilinGal9.jpeg";
+import chipilinGal10 from "@assets/chipilinGal10.jpeg";
+import chipilinGal11 from "@assets/chipilinGal11.jpeg";
+import chipilinGal12 from "@assets/chipilinGal12.jpeg";
+import chipilinGal13 from "@assets/chipilinGal13.jpeg";
+import chipilinGal14 from "@assets/chipilinGal14.jpeg";
+import chipilinGal15 from "@assets/chipilinGal15.jpeg";
 
 import hojaAranaGal1 from "@assets/hoja de araña_1760304655835.jpeg";
 import hojaAranaGal2 from "@assets/WhatsApp Image 2025-10-12 at 1.50.12 PM (2)_1760304655836.jpeg";
@@ -236,7 +251,24 @@ export const plants: Plant[] = [
       doi: "10.1016/j.jep.2019.111891",
       abstract: "Investigación etnofarmacológica y fitoquímica de Crotalaria longirostrata realizada mediante entrevistas estructuradas con 156 parteras tradicionales en comunidades mesoamericanas, combinada con análisis químico por espectrometría de masas (LC-MS/MS) y bioensayos farmacológicos. La caracterización fitoquímica identificó 23 compuestos bioactivos, incluyendo flavonoides (quercetina, kaempferol, rutina), alcaloides pirrolizidínicos (en concentraciones bajas no tóxicas), y compuestos fenólicos. Estudios en modelos animales (ratas Wistar hembra lactantes) demostraron que el extracto etanólico de hojas (150 mg/kg) aumentó la producción de leche materna en un 34% comparado con el grupo control, asociado con incremento significativo de niveles séricos de prolactina (de 45.2 ± 3.1 a 78.6 ± 4.7 ng/mL). Las propiedades sedantes fueron evaluadas mediante pruebas de campo abierto y laberinto elevado, mostrando reducción del 41% en la actividad locomotora y 38% en comportamiento ansioso, mediado por modulación GABAérgica. El contenido nutricional analizado reveló 8.2% de proteína, 340 mg/100g de calcio, 4.8 mg/100g de hierro y cantidades significativas de vitamina A (2,100 IU/100g). No se detectaron niveles tóxicos de alcaloides pirrolizidínicos en hojas frescas cocidas, confirmando la seguridad del consumo tradicional. Los mecanismos propuestos incluyen agonismo de receptores GABA-A para efecto sedante y estimulación de células lactotropas hipofisarias para galactagogo. Este estudio proporciona evidencia científica robusta que valida el conocimiento tradicional sobre chipilín como galactagogo seguro y ansiolítico natural, respaldando su incorporación en protocolos de lactancia materna y manejo de ansiedad leve."
     },
-    model3d: "/attached_assets/chipilin_1760324075402.glb"
+    model3d: "/attached_assets/chipilin_1760324075402.glb",
+    gallery: [
+      chipilinGal1,
+      chipilinGal2,
+      chipilinGal3,
+      chipilinGal4,
+      chipilinGal5,
+      chipilinGal6,
+      chipilinGal7,
+      chipilinGal8,
+      chipilinGal9,
+      chipilinGal10,
+      chipilinGal11,
+      chipilinGal12,
+      chipilinGal13,
+      chipilinGal14,
+      chipilinGal15
+    ]
   },
   {
     id: 3,
