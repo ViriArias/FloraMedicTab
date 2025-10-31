@@ -85,7 +85,27 @@ import chipilinGal12 from "@assets/chipilinGal12.jpeg";
 import chipilinGal13 from "@assets/chipilinGal13.jpeg";
 import chipilinGal14 from "@assets/chipilinGal14.jpeg";
 import chipilinGal15 from "@assets/chipilinGal15.jpeg";
-import pataDeVaca from "@assets/stock_images/bauhinia_forficata_p_f033cbb1.jpg";
+import pataDeVacaGal1 from "@assets/pataDeVacaGal1.jpeg";
+import pataDeVacaGal2 from "@assets/pataDeVacaGal2.jpeg";
+import pataDeVacaGal3 from "@assets/pataDeVacaGal3.jpeg";
+import pataDeVacaGal4 from "@assets/pataDeVacaGal4.jpeg";
+import pataDeVacaGal5 from "@assets/pataDeVacaGal5.jpeg";
+import pataDeVacaGal6 from "@assets/pataDeVacaGal6.jpeg";
+import pataDeVacaGal7 from "@assets/pataDeVacaGal7.jpeg";
+import pataDeVacaGal8 from "@assets/pataDeVacaGal8.jpeg";
+import pataDeVacaGal9 from "@assets/pataDeVacaGal9.jpeg";
+import pataDeVacaGal10 from "@assets/pataDeVacaGal10.jpeg";
+import pataDeVacaGal11 from "@assets/pataDeVacaGal11.jpeg";
+import pataDeVacaGal12 from "@assets/pataDeVacaGal12.jpeg";
+import pataDeVacaGal13 from "@assets/pataDeVacaGal13.jpeg";
+import pataDeVacaGal14 from "@assets/pataDeVacaGal14.jpeg";
+import pataDeVacaGal15 from "@assets/pataDeVacaGal15.jpeg";
+import pataDeVacaGal16 from "@assets/pataDeVacaGal16.jpeg";
+import pataDeVacaGal17 from "@assets/pataDeVacaGal17.jpeg";
+import pataDeVacaGal18 from "@assets/pataDeVacaGal18.jpeg";
+import pataDeVacaGal19 from "@assets/pataDeVacaGal19.jpeg";
+import pataDeVacaGal20 from "@assets/pataDeVacaGal20.jpeg";
+import pataDeVaca from "@assets/pataDeVacaGal1.jpeg";
 import guarumoGal1 from "@assets/guarumoGal1.jpeg";
 import guarumoGal2 from "@assets/guarumoGal2.jpeg";
 import guarumoGal3 from "@assets/guarumoGal3.jpeg";
@@ -847,7 +867,29 @@ export const plants: Plant[] = [
       year: 2003,
       doi: "10.1016/S0378-8741(02)00330-8",
       abstract: "Investigación experimental sobre el efecto anti-hiperglucémico del extracto acuoso de hojas de Bauhinia forficata en ratas diabéticas inducidas por streptozotocina (STZ), incluyendo caracterización fitoquímica, mecanismos de acción, y evaluación de seguridad. Ratas Wistar macho fueron divididas en grupos: control normal, diabético sin tratamiento, diabético tratado con extracto de B. forficata (500 mg/kg/día vía oral), y diabético tratado con glibenclamida (control positivo 10 mg/kg). El tratamiento se administró durante 28 días. El extracto acuoso de hojas de B. forficata redujo significativamente la glucosa sérica en ayunas de animales diabéticos: de 428 ± 38 mg/dL (diabéticos no tratados) a 187 ± 24 mg/dL (tratados con extracto), representando reducción del 56%, efecto comparable a glibenclamida (163 ± 19 mg/dL). La curva de tolerancia a glucosa oral (OGTT) mejoró sustancialmente en animales tratados, con área bajo la curva reducida en 48% comparado con diabéticos no tratados. Los niveles de hemoglobina glicosilada (HbA1c) disminuyeron de 11.2 ± 0.8% a 7.4 ± 0.6%, indicando control glicémico sostenido. Análisis de mecanismos de acción revelaron que el extracto: (1) incrementó la sensibilidad a insulina medida por índice HOMA-IR mejorado en 67%, (2) preservó parcialmente la función de células β pancreáticas evidenciado por niveles de insulina sérica incrementados de 0.32 ± 0.08 a 0.89 ± 0.14 ng/mL, (3) aumentó la captación de glucosa por músculo esquelético en 42% mediante translocación de transportador GLUT4, (4) inhibió enzimas digestivas α-amilasa (IC50 = 1.2 mg/mL) y α-glucosidasa (IC50 = 0.87 mg/mL) retardando absorción de carbohidratos, y (5) suprimió gluconeogénesis hepática reduciendo actividad de glucosa-6-fosfatasa en 34% y fosfoenolpiruvato carboxiquinasa en 29%. El perfil lipídico mejoró significativamente: colesterol total reducido en 23%, triglicéridos en 31%, colesterol LDL en 28%, y colesterol HDL incrementado en 18%. Evaluación de función renal mostró protección contra nefropatía diabética: creatinina sérica, BUN y proteinuria redujeron significativamente, con preservación de arquitectura glomerular en histopatología renal. Análisis fitoquímico por HPLC-DAD-MS identificó compuestos bioactivos responsables: kaempferitrina (kaempferol-3,7-dirhamnosido, 34.2 mg/g extracto seco) identificado como principal compuesto hipoglucemiante, junto con quercetina-3-O-ramnosido (18.7 mg/g), rutina (12.4 mg/g), ácido clorogénico (9.8 mg/g), y cumarinas. La kaempferitrina aislada mostró actividad hipoglucemiante potente cuando administrada pura (50 mg/kg), confirmando su rol protagónico. Estudios de estrés oxidativo demostraron que el extracto posee propiedades antioxidantes potentes, incrementando actividad de enzimas antioxidantes endógenas (SOD +58%, catalasa +47%, glutatión peroxidasa +52%) y reduciendo marcadores de peroxidación lipídica (TBARS -63%, carbonilos proteicos -51%). Evaluaciones de seguridad y toxicidad mostraron que el extracto es bien tolerado: toxicidad aguda DL50 >5 g/kg vía oral, sin alteraciones hematológicas, hepáticas o renales en estudios de toxicidad subcrónica de 90 días a dosis terapéuticas. No se observaron efectos hipoglucémicos en animales normoglicémicos, sugiriendo mecanismo de acción dependiente del estado diabético. Este estudio proporciona evidencia científica robusta que valida el uso etnomedicinal tradicional de B. forficata como tratamiento anti-diabético, identificando kaempferitrina como principio activo clave y elucidando múltiples mecanismos de acción complementarios. Los resultados respaldan su uso como fitoterapia adjuvante en manejo de diabetes tipo 2, aunque se recomienda supervisión médica, monitoreo de glucosa, y precaución con medicamentos antidiabéticos convencionales para evitar hipoglucemia. Estudios clínicos controlados en humanos están justificados para establecer dosis óptimas, eficacia comparativa y perfil de seguridad a largo plazo."
-    }
+    },
+    gallery: [
+      pataDeVacaGal1,
+      pataDeVacaGal2,
+      pataDeVacaGal3,
+      pataDeVacaGal4,
+      pataDeVacaGal5,
+      pataDeVacaGal6,
+      pataDeVacaGal7,
+      pataDeVacaGal8,
+      pataDeVacaGal9,
+      pataDeVacaGal10,
+      pataDeVacaGal11,
+      pataDeVacaGal12,
+      pataDeVacaGal13,
+      pataDeVacaGal14,
+      pataDeVacaGal15,
+      pataDeVacaGal16,
+      pataDeVacaGal17,
+      pataDeVacaGal18,
+      pataDeVacaGal19,
+      pataDeVacaGal20
+    ]
   },
   {
     id: 15,
