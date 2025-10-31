@@ -86,7 +86,27 @@ import chipilinGal13 from "@assets/chipilinGal13.jpeg";
 import chipilinGal14 from "@assets/chipilinGal14.jpeg";
 import chipilinGal15 from "@assets/chipilinGal15.jpeg";
 import pataDeVaca from "@assets/stock_images/bauhinia_forficata_p_f033cbb1.jpg";
-import guarumo from "@assets/stock_images/cecropia_obtusifolia_a40778e0.jpg";
+import guarumoGal1 from "@assets/guarumoGal1.jpeg";
+import guarumoGal2 from "@assets/guarumoGal2.jpeg";
+import guarumoGal3 from "@assets/guarumoGal3.jpeg";
+import guarumoGal4 from "@assets/guarumoGal4.jpeg";
+import guarumoGal5 from "@assets/guarumoGal5.jpeg";
+import guarumoGal6 from "@assets/guarumoGal6.jpeg";
+import guarumoGal7 from "@assets/guarumoGal7.jpeg";
+import guarumoGal8 from "@assets/guarumoGal8.jpeg";
+import guarumoGal9 from "@assets/guarumoGal9.jpeg";
+import guarumoGal10 from "@assets/guarumoGal10.jpeg";
+import guarumoGal11 from "@assets/guarumoGal11.jpeg";
+import guarumoGal12 from "@assets/guarumoGal12.jpeg";
+import guarumoGal13 from "@assets/guarumoGal13.jpeg";
+import guarumoGal14 from "@assets/guarumoGal14.jpeg";
+import guarumoGal15 from "@assets/guarumoGal15.jpeg";
+import guarumoGal16 from "@assets/guarumoGal16.jpeg";
+import guarumoGal17 from "@assets/guarumoGal17.jpeg";
+import guarumoGal18 from "@assets/guarumoGal18.jpeg";
+import guarumoGal19 from "@assets/guarumoGal19.jpeg";
+import guarumoGal20 from "@assets/guarumoGal20.jpeg";
+import guarumo from "@assets/guarumoGal1.jpeg";
 import guanabanaGal1 from "@assets/guanabanaGal1.jpeg";
 import guanabanaGal2 from "@assets/guanabanaGal2.jpeg";
 import guanabanaGal3 from "@assets/guanabanaGal3.jpeg";
@@ -861,6 +881,28 @@ export const plants: Plant[] = [
       year: 2005,
       doi: "10.1016/j.jep.2005.04.019",
       abstract: "Estudio etnofarmacológico y evaluación hipoglucemiante de Cecropia obtusifolia, planta ampliamente utilizada en medicina tradicional mexicana para diabetes mellitus, mediante encuestas etnobotánicas, análisis fitoquímico y bioensayos en modelos animales. Entrevistas estructuradas con 87 curanderos tradicionales y diabéticos en comunidades rurales de México revelaron que C. obtusifolia es una de las plantas antidiabéticas más utilizadas, con 73% de informantes reportando eficacia en control glicémico. Extractos acuosos (infusiones tradicionales) y etanólicos de hojas fueron evaluados en ratas normales y diabéticas inducidas por streptozotocina. La administración aguda de extracto acuoso (300 mg/kg) a ratas diabéticas redujo glucosa sérica en 31% después de 4 horas, mientras que en tratamiento crónico (21 días, 200 mg/kg/día) la reducción fue de 42%, con normalización parcial de curva de tolerancia a glucosa oral. El extracto no produjo hipoglucemia en animales normoglicémicos, indicando mecanismo regulatorio selectivo. Fraccionamiento bioguiado del extracto etanólico identificó compuestos responsables de actividad hipoglucemiante: ácido clorogénico (compuesto mayoritario, 18.4 mg/g extracto seco), isoorientina (flavona-C-glucósido, 12.7 mg/g), orientina (9.8 mg/g), ácido cafeico (8.3 mg/g), quercetina-3-O-ramnosido (6.4 mg/g), y ácidos triterpénicos (ácido ursolico, ácido oleanólico). El ácido clorogénico purificado mostró actividad hipoglucemiante significativa (IC50 = 45 μM en ensayo de inhibición de α-glucosidasa), confirmando su contribución a efecto antidiabético. Estudios mecanísticos revelaron que el extracto: (1) inhibe enzimas digestivas α-amilasa pancreática (IC50 = 2.3 mg/mL) y α-glucosidasa intestinal (IC50 = 1.8 mg/mL), retardando digestión y absorción de carbohidratos complejos, (2) incrementa captación de glucosa en células musculares L6 vía estimulación de translocación de GLUT4 (aumento 87% en presencia del extracto), (3) mejora sensibilidad a insulina evaluado por índice HOMA-IR reducido en 53%, (4) protege células β pancreáticas contra estrés oxidativo preservando secreción de insulina, y (5) posee propiedades antioxidantes potentes (DPPH IC50 = 12.4 μg/mL, FRAP = 847 μmol Fe2+/g) que reducen complicaciones diabéticas asociadas a estrés oxidativo. Evaluación adicional de actividad cardioprotectora e hipotensora mostró que el extracto reduce presión arterial en ratas hipertensas (reducción 12-18 mmHg), mejora función endotelial, y protege contra remodelación cardíaca en modelo diabético, mediado por incremento de biodisponibilidad de óxido nítrico y propiedades vasodilatadoras de flavonoides. Actividad antiinflamatoria fue confirmada en modelos de edema de pata por carragenina (reducción 47%) y artritis inducida (mejora de score artrítico 58%), asociada con inhibición de producción de mediadores inflamatorios (TNF-α, IL-1β, PGE2) y modulación de vía COX-2/NF-κB. Estudios de toxicidad aguda y subcrónica demostraron perfil de seguridad favorable: DL50 >5 g/kg vía oral, sin hepatotoxicidad, nefrotoxicidad o alteraciones hematológicas en administración de 90 días a dosis terapéuticas. Análisis comparativo con metformina (agente antidiabético estándar) mostró que mientras metformina tiene efecto hipoglucemiante más potente, C. obtusifolia ofrece beneficios adicionales de protección cardiovascular, antiinflamación y antioxidación, sugiriendo potencial como terapia complementaria. Este estudio valida científicamente el uso etnomedicinal tradicional de guarumo para diabetes, hipertensión e inflamación, identificando ácido clorogénico e isoorientina como principales compuestos bioactivos y elucidando múltiples mecanismos de acción sinérgicos. Se recomienda como fitoterapia adjuvante en manejo de diabetes tipo 2 con supervisión médica, monitoreo de glucosa, y precaución con medicamentos antidiabéticos para evitar hipoglucemia. Estudios clínicos en humanos son necesarios para establecer eficacia, dosis óptimas y seguridad a largo plazo en poblaciones diabéticas."
-    }
+    },
+    gallery: [
+      guarumoGal1,
+      guarumoGal2,
+      guarumoGal3,
+      guarumoGal4,
+      guarumoGal5,
+      guarumoGal6,
+      guarumoGal7,
+      guarumoGal8,
+      guarumoGal9,
+      guarumoGal10,
+      guarumoGal11,
+      guarumoGal12,
+      guarumoGal13,
+      guarumoGal14,
+      guarumoGal15,
+      guarumoGal16,
+      guarumoGal17,
+      guarumoGal18,
+      guarumoGal19,
+      guarumoGal20
+    ]
   }
 ];
