@@ -889,7 +889,8 @@ export const plants: Plant[] = [
       pataDeVacaGal18,
       pataDeVacaGal19,
       pataDeVacaGal20
-    ]
+    ],
+    model3d: "/attached_assets/pataDeVaca.glb"
   },
   {
     id: 15,
@@ -945,6 +946,7 @@ export const plants: Plant[] = [
       guarumoGal18,
       guarumoGal19,
       guarumoGal20
-    ]
+    ],
+    model3d: "/attached_assets/guarumo.glb"
   }
 ];
