@@ -85,9 +85,24 @@ import chipilinGal12 from "@assets/chipilinGal12.jpeg";
 import chipilinGal13 from "@assets/chipilinGal13.jpeg";
 import chipilinGal14 from "@assets/chipilinGal14.jpeg";
 import chipilinGal15 from "@assets/chipilinGal15.jpeg";
-import guanabana from "@assets/stock_images/annona_muricata_sour_a7e10614.jpg";
 import pataDeVaca from "@assets/stock_images/bauhinia_forficata_p_f033cbb1.jpg";
 import guarumo from "@assets/stock_images/cecropia_obtusifolia_a40778e0.jpg";
+import guanabanaGal1 from "@assets/guanabanaGal1.jpeg";
+import guanabanaGal2 from "@assets/guanabanaGal2.jpeg";
+import guanabanaGal3 from "@assets/guanabanaGal3.jpeg";
+import guanabanaGal4 from "@assets/guanabanaGal4.jpeg";
+import guanabanaGal5 from "@assets/guanabanaGal5.jpeg";
+import guanabanaGal6 from "@assets/guanabanaGal6.jpeg";
+import guanabanaGal7 from "@assets/guanabanaGal7.jpeg";
+import guanabanaGal8 from "@assets/guanabanaGal8.jpeg";
+import guanabanaGal9 from "@assets/guanabanaGal9.jpeg";
+import guanabanaGal10 from "@assets/guanabanaGal10.jpeg";
+import guanabanaGal11 from "@assets/guanabanaGal11.jpeg";
+import guanabanaGal12 from "@assets/guanabanaGal12.jpeg";
+import guanabanaGal13 from "@assets/guanabanaGal13.jpeg";
+import guanabanaGal14 from "@assets/guanabanaGal14.jpeg";
+import guanabanaGal15 from "@assets/guanabanaGal15.jpeg";
+import guanabana from "@assets/guanabanaGal1.jpeg";
 
 import hojaAranaGal1 from "@assets/hoja de araña_1760304655835.jpeg";
 import hojaAranaGal2 from "@assets/WhatsApp Image 2025-10-12 at 1.50.12 PM (2)_1760304655836.jpeg";
@@ -762,7 +777,24 @@ export const plants: Plant[] = [
       year: 2015,
       doi: "10.1186/s12906-015-0598-4",
       abstract: "Revisión comprehensiva y meta-análisis de estudios fitoquímicos, farmacológicos y toxicológicos de Annona muricata publicados entre 1990-2015, evaluando evidencia científica sobre actividades terapéuticas tradicionales. La caracterización fitoquímica identificó más de 212 compuestos bioactivos aislados de diferentes partes de la planta, destacando: (1) Acetogeninas annonáceas - familia única de 117 compuestos con estructura de cadena larga de hidrocarburos y anillo lactona, incluyendo annonacina, annonacinona, annohexocina, muricatocina A-C, y bullatacina, con actividad citotóxica potente; (2) Alcaloides isoquinolínicos - coreximina, reticulina, anomurina; (3) Compuestos fenólicos - ácido gálico, epicatequina, quercetina; (4) Terpenoides y esteroides - β-sitosterol, estigmasterol, campesterol. Estudios de actividad anticancerígena in vitro demostraron que extractos y acetogeninas purificadas exhiben citotoxicidad selectiva contra múltiples líneas celulares de cáncer humano: mama (MCF-7, MDA-MB-231), próstata (PC-3, LNCaP), colon (HT-29, HCT-116), pulmón (A549, NCI-H460), páncreas (PANC-1), hígado (HepG2), con IC50 en rango nanomolar para acetogeninas purificadas (0.01-5.8 μg/mL). Mecanismos de acción incluyen: inhibición del complejo I de la cadena de transporte de electrones mitocondrial (bloqueo de ATP), inducción de apoptosis vía mitocondrial, arresto del ciclo celular en fase G1, modulación de expresión de genes pro y antiapoptóticos (Bcl-2, Bax, p53), e inhibición de vías de señalización de supervivencia celular (PI3K/Akt, mTOR). Actividad antidiabética evaluada en modelos animales (ratas diabéticas inducidas por streptozotocina) mostró que extracto de hojas (100-300 mg/kg) redujo glucosa sérica en 29-48%, mejoró tolerancia a glucosa, incrementó niveles de insulina, y regeneró parcialmente células β pancreáticas, mediado por inhibición de α-glucosidasa, estimulación de captación de glucosa muscular, y propiedades antioxidantes. Estudios de hipertensión demostraron efectos vasodilatadores e hipotensores en modelos animales hipertensos, con reducción de presión arterial sistólica de 18-26 mmHg, mediado por antagonismo de canales de calcio, incremento de óxido nítrico endotelial, y bloqueo de angiotensina. Actividad antimicrobiana confirmada contra bacterias Gram-positivas y Gram-negativas (S. aureus, E. coli, P. aeruginosa), hongos (Candida spp.), y parásitos (Plasmodium, Leishmania, Trypanosoma). Propiedades antiinflamatorias, analgésicas, antiulcerosas, hepatoprotectoras, y neuroprotectoras también documentadas. Evaluaciones de toxicidad revelaron preocupaciones importantes: estudios neurotoxicológicos indicaron que consumo crónico y excesivo de preparaciones de A. muricata, particularmente de hojas, se asoció con neurodegeneración tipo parkinsonismo en modelos animales y estudios epidemiológicos en Guadalupe, mediado por acumulación de acetogeninas en cerebro que causan disfunción mitocondrial neuronal. Toxicidad aguda fue baja (DL50 >5 g/kg vía oral), pero uso prolongado requiere precaución. El extracto mostró seguridad en estudios de toxicidad subcrónica a dosis terapéuticas, sin hepatotoxicidad o nefrotoxicidad significativa. Este compendio científico valida parcialmente usos etnomedicinales tradicionales de guanábana, particularmente para diabetes, hipertensión, infecciones y potencial anticancerígeno, aunque se requieren estudios clínicos controlados en humanos. Las acetogeninas annonáceas representan una clase prometedora de compuestos antineoplásicos naturales con mecanismos únicos, justificando investigación farmacéutica continua. Recomendaciones: consumo moderado del fruto es seguro y benéfico; uso medicinal de hojas debe ser supervisado y de corto plazo; evitar durante embarazo y con enfermedad de Parkinson; interacciones potenciales con medicamentos antihipertensivos y antidiabéticos requieren monitoreo."
-    }
+    },
+    gallery: [
+      guanabanaGal1,
+      guanabanaGal2,
+      guanabanaGal3,
+      guanabanaGal4,
+      guanabanaGal5,
+      guanabanaGal6,
+      guanabanaGal7,
+      guanabanaGal8,
+      guanabanaGal9,
+      guanabanaGal10,
+      guanabanaGal11,
+      guanabanaGal12,
+      guanabanaGal13,
+      guanabanaGal14,
+      guanabanaGal15
+    ]
   },
   {
     id: 14,
