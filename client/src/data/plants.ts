@@ -185,6 +185,12 @@ import cundeamorGal10 from "@assets/cundeamor_gal_10.jpeg";
 import cundeamorGal11 from "@assets/cundeamor_gal_11.jpeg";
 import cundeamorGal12 from "@assets/cundeamor_gal_12.jpeg";
 import cundeamorGal13 from "@assets/cundeamor_gal_13.jpeg";
+import cundeamorGal14 from "@assets/dos cunde (3)_1764082894817.jpeg";
+import cundeamorGal15 from "@assets/dos cunde (5)_1764082894819.jpeg";
+import cundeamorGal16 from "@assets/WhatsApp Image 2025-10-28 at 10.21.01 PM (2)_1764082894819.jpeg";
+import cundeamorGal17 from "@assets/WhatsApp Image 2025-10-28 at 10.21.15 PM (2)_1764082894820.jpeg";
+import cundeamorGal18 from "@assets/WhatsApp Image 2025-10-29 at 12.14.52 PM_1764082894821.jpeg";
+import cundeamorGal19 from "@assets/WhatsApp Image 2025-10-29 at 12.15.13 PM (6)_1764082894822.jpeg";
 
 import magueyMoradoGal1 from "@assets/maguey_morado_gal_1.jpeg";
 import magueyMoradoGal2 from "@assets/maguey_morado_gal_2.png";
@@ -476,7 +482,13 @@ export const plants: Plant[] = [
       cundeamorGal10,
       cundeamorGal11,
       cundeamorGal12,
-      cundeamorGal13
+      cundeamorGal13,
+      cundeamorGal14,
+      cundeamorGal15,
+      cundeamorGal16,
+      cundeamorGal17,
+      cundeamorGal18,
+      cundeamorGal19
     ]
   },
   {
