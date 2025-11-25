@@ -806,7 +806,7 @@ export const plants: Plant[] = [
       "Consumo del fruto fresco: pulpa rica en proteínas, carbohidratos, vitaminas B1, B2 y C",
       "Jugos y procesados: frescos, helados, yogures y mermeladas como fuente de vitaminas, minerales y fibra dietética"
     ],
-    location: "Cultivada extensamente en huertos familiares del sureste de México, incluyendo Tabasco, Campeche (Champotón), Chiapas (Palenque) y otras regiones tropicales. Los huertos familiares juegan un papel fundamental proporcionando servicios ecosistémicos esenciales como polinización, refugio de fauna e intercambio de material genético entre poblaciones",
+    location: "Cultivada en huertos familiares del sureste de México, común en Tabasco, Campeche, Chiapas y regiones tropicales de Centro, Cárdenas y Comalcalco",
     mapCoordinates: {
       latitude: 18.1527,
       longitude: -93.3586
