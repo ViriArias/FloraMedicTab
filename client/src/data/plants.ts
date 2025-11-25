@@ -54,6 +54,12 @@ import murcielagoGal19 from "@assets/murcielagoGal19.jpeg";
 import murcielagoGal20 from "@assets/murcielagoGal20.jpeg";
 import magueyMorado from "@assets/maguey morado_1760303566229.jpeg";
 import muicle from "@assets/MUICLE_1760303653020.jpg";
+import muicleGal1 from "@assets/muicle (1)_1764082784969.jpeg";
+import muicleGal2 from "@assets/muicle (1)_1764082784970.webp";
+import muicleGal3 from "@assets/muicle (2)_1764082784971.jpeg";
+import muicleGal4 from "@assets/muicle (3)_1764082784971.jpeg";
+import muicleGal5 from "@assets/muicle (4)_1764082784972.jpeg";
+import muicleGal6 from "@assets/muicle (5)_1764082784972.jpeg";
 import oreganon from "@assets/OREGANON_1760303724033.jpeg";
 import paloTinto from "@assets/palotinto_1761616773385.webp";
 import paloTintoGal1 from "@assets/paloTintoGal1.jpeg";
@@ -653,7 +659,15 @@ export const plants: Plant[] = [
       doi: "10.1155/2012/701261",
       abstract: "Cribado in vitro de plantas medicinales usadas en México como antidiabéticos con actividades inhibidoras de glucosidasa y lipasa. Este trabajo muestra el efecto inhibidor sobre las enzimas glucosidasa y lipasa de 23 plantas medicinales descritas como tratamientos tradicionales para diabetes en diversas fuentes mexicanas, incluyendo Justicia spicigera (muicle). Los extractos hidroalcohólicos de las plantas seleccionadas fueron evaluados a 1 mg/mL para actividad inhibidora de glucosidasa y 0.25 mg/mL para lipasa. Se utilizaron Camellia sinensis, acarbosa y orlistat como controles positivos. Se realizaron curvas dosis-respuesta con las especies más activas. El 60% de todos los extractos probados inhibieron más del 25% de la actividad de α-glucosidasa. C. sinensis mostró una inhibición del 85% (IC50 = 299 μg/mL), mientras que Ludwigia octovalvis e Iostephane heterophylla mostraron la mayor inhibición (82.7%, IC50 = 202 μg/mL y 60.6%, IC50 = 509 μg/mL, respectivamente). Respecto a la actividad lipasa, L. octovalvis y Tecoma stans fueron los tratamientos más inhibidores (31.4%, IC50 = 288 μg/mL; 27.2%, IC50 = 320 μg/mL), mientras que C. sinensis mostró 45% de inhibición (IC50 = 310 μg/mL). J. spicigera mostró 0.4±1.5% de inhibición de α-glucosidasa y 12.7±4.3% de inhibición de lipasa. Las fuentes etnomédicas consultadas incluyeron compilaciones de Cano, Aguilar y Xolalpa, Andrade-Cetto y Heinrich, y Romero-Cerecero et al. Las especies vegetales fueron recolectadas en el estado de Morelos, México, y los especímenes fueron depositados en el Herbario del IMSS (IMSSH). Los ensayos de inhibición de glucosidasa se realizaron por cuadruplicado, donde el almidón de maíz (12.5 mg/mL) fue digerido por enzima cruda (homogeneizado de mucosa intestinal de ratas Sprague Dawley) a 37°C durante 10 minutos y la glucosa liberada fue cuantificada por reactivo clínico basado en glucosa oxidasa. Estos resultados indican que una alta proporción de plantas usadas en México como tratamiento para diabetes muestran inhibición significativa de estas enzimas digestivas, validando el conocimiento etnomédico mexicano y proporcionando candidatos para análisis fitoquímicos y farmacológicos in vivo dirigidos al desarrollo de prototipos de fitofármacos para control de diabetes."
     },
-    model3d: "/attached_assets/muicle_1760324075408.glb"
+    model3d: "/attached_assets/muicle_1760324075408.glb",
+    gallery: [
+      muicleGal1,
+      muicleGal2,
+      muicleGal3,
+      muicleGal4,
+      muicleGal5,
+      muicleGal6
+    ]
   },
   {
     id: 10,
