@@ -1,4 +1,4 @@
-import { X, Leaf, Droplets, Book, MapPin, FileText, Box, Images, ZoomIn, Languages, Microscope, FlaskConical, Activity, Shield, Pill } from "lucide-react";
+import { X, Leaf, Droplets, Book, MapPin, FileText, Box, Images, ZoomIn, Languages, Microscope, FlaskConical, Activity, Shield, Pill, ChevronLeft, ChevronRight } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader } from "@/components/ui/dialog";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
@@ -49,7 +49,14 @@ declare global {
 export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalProps) {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
   const [modelError, setModelError] = useState(false);
+  const [currentGalleryIndex, setCurrentGalleryIndex] = useState(0);
   const modelViewerRef = useRef<any>(null);
+
+  useEffect(() => {
+    if (isOpen) {
+      setCurrentGalleryIndex(0);
+    }
+  }, [isOpen, plant?.id]);
   
   useEffect(() => {
     if (!plant?.model3d || !isOpen) return;
@@ -301,28 +308,103 @@ export function PlantDetailModal({ plant, isOpen, onClose }: PlantDetailModalPro
                 </div>
                 <div>
                   <h3 className="font-semibold text-2xl">Galería de Imágenes</h3>
-                  <p className="text-sm text-muted-foreground">Haz clic para ampliar</p>
+                  <p className="text-sm text-muted-foreground">Navega entre las imágenes o haz clic para ampliar</p>
                 </div>
               </div>
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-                {plant.gallery.map((img, index) => (
-                  <div
-                    key={index}
-                    onClick={() => setSelectedImage(img)}
-                    className="relative aspect-square rounded-lg overflow-visible border-2 border-border hover-elevate cursor-pointer group"
-                    data-testid={`gallery-image-${index}`}
-                  >
-                    <img
-                      src={img}
-                      alt={`${plant.name} - Imagen ${index + 1}`}
-                      className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
-                    />
-                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
-                      <ZoomIn className="h-10 w-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 drop-shadow-lg" />
+              
+              <Card className="border-2 border-primary/20 overflow-hidden">
+                <CardContent className="p-4">
+                  <div className="relative">
+                    <div 
+                      className="relative aspect-video rounded-lg overflow-hidden cursor-pointer group"
+                      onClick={() => setSelectedImage(plant.gallery![currentGalleryIndex])}
+                      data-testid="gallery-main-image"
+                    >
+                      <img
+                        src={plant.gallery[currentGalleryIndex]}
+                        alt={`${plant.name} - Imagen ${currentGalleryIndex + 1}`}
+                        className="w-full h-full object-contain bg-muted/30"
+                      />
+                      <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center">
+                        <ZoomIn className="h-12 w-12 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 drop-shadow-lg" />
+                      </div>
                     </div>
+                    
+                    <Button
+                      variant="secondary"
+                      size="icon"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setCurrentGalleryIndex(prev => 
+                          prev === 0 ? plant.gallery!.length - 1 : prev - 1
+                        );
+                      }}
+                      className="absolute left-2 top-1/2 -translate-y-1/2 bg-background/90 hover:bg-background shadow-lg"
+                      data-testid="button-gallery-prev"
+                    >
+                      <ChevronLeft className="h-5 w-5" />
+                    </Button>
+                    
+                    <Button
+                      variant="secondary"
+                      size="icon"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setCurrentGalleryIndex(prev => 
+                          prev === plant.gallery!.length - 1 ? 0 : prev + 1
+                        );
+                      }}
+                      className="absolute right-2 top-1/2 -translate-y-1/2 bg-background/90 hover:bg-background shadow-lg"
+                      data-testid="button-gallery-next"
+                    >
+                      <ChevronRight className="h-5 w-5" />
+                    </Button>
                   </div>
-                ))}
-              </div>
+                  
+                  <div className="flex items-center justify-center gap-2 mt-4">
+                    <span className="text-sm font-medium text-muted-foreground">
+                      Imagen {currentGalleryIndex + 1} de {plant.gallery.length}
+                    </span>
+                  </div>
+                  
+                  <div className="flex items-center justify-center gap-2 mt-3">
+                    {plant.gallery.map((_, index) => (
+                      <button
+                        key={index}
+                        onClick={() => setCurrentGalleryIndex(index)}
+                        className={`w-2.5 h-2.5 rounded-full transition-all duration-200 ${
+                          index === currentGalleryIndex 
+                            ? 'bg-primary w-6' 
+                            : 'bg-muted-foreground/30 hover:bg-muted-foreground/50'
+                        }`}
+                        data-testid={`gallery-dot-${index}`}
+                        aria-label={`Ir a imagen ${index + 1}`}
+                      />
+                    ))}
+                  </div>
+                  
+                  <div className="grid grid-cols-6 md:grid-cols-8 lg:grid-cols-10 gap-2 mt-4">
+                    {plant.gallery.map((img, index) => (
+                      <div
+                        key={index}
+                        onClick={() => setCurrentGalleryIndex(index)}
+                        className={`relative aspect-square rounded-md overflow-hidden cursor-pointer transition-all duration-200 ${
+                          index === currentGalleryIndex 
+                            ? 'ring-2 ring-primary ring-offset-2 ring-offset-background' 
+                            : 'opacity-60 hover:opacity-100'
+                        }`}
+                        data-testid={`gallery-thumbnail-${index}`}
+                      >
+                        <img
+                          src={img}
+                          alt={`${plant.name} - Miniatura ${index + 1}`}
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           )}
 
