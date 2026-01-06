@@ -259,7 +259,7 @@ export const plants: Plant[] = [
       "Chayamansa"
     ],
     characteristics: "Arbusto perenne de la familia Euphorbiaceae de 2-6 metros de altura, con tallos herbáceos cuando jóvenes que se lignifican con el tiempo. Presenta hojas grandes, palmadas, alternas de 15-30 cm de diámetro, divididas en 5-7 lóbulos profundos con márgenes dentados de color verde brillante. Las hojas contienen pelos urticantes que pueden causar irritación al contacto directo. Flores pequeñas blancas agrupadas en inflorescencias. La planta destaca por su excepcional valor nutricional: rica en proteínas (hasta 25% en peso seco), hierro, calcio, vitamina A, vitamina C, complejo B y minerales esenciales. Contiene glucósidos cianogénicos que se eliminan completamente mediante cocción. Sistema radicular vigoroso y resistencia a la sequía.",
-    traditionalUse: "Conocida como el 'espinaca maya', se usa para controlar diabetes, reducir colesterol, mejorar circulación y fortalecer huesos. También para aliviar problemas digestivos.",
+    traditionalUse: "Conocida como espinaca maya, es usada tradicionalmente para tratar dolores de riñon, diferentes tipos de granos y para la diabetes. Tambien se utiliza para aliviar problemas digestivos y fortalecer los huesos y la circulación.",
     preparation: [
       "Infusión: hervir 3-5 hojas en 1 litro de agua por 10-15 minutos",
       "Consumo cocido: hojas hervidas agregadas a ensaladas, sopas o guisos",
