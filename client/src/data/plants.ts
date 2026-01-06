@@ -1,4 +1,4 @@
-import chaya from "@assets/tree-spinach-cnidoscolus-chayamansa-mcvaugh-very-nutritious-vegetable-scientifically-named-good-source-protein-vitamins-230715163_1759724080325.webp";
+import chaya from "@assets/WhatsApp_Image_2025-10-12_at_1.50.43_PM_(1)_1767742503549.jpeg";
 import chipilin from "@assets/chipilin_1760303176399.jpeg";
 import cocohite from "@assets/stock_images/gliricidia_sepium_tr_720cd4e1.jpg";
 import cuijinicuil from "@assets/cuijinicuil_1760303267259.jpeg";
