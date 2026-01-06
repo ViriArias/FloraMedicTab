@@ -389,9 +389,7 @@ export const plants: Plant[] = [
     characteristics: "Árbol perenne de la familia Fabaceae de 8-15 metros de altura, con copa amplia y densa. Tronco cilíndrico con corteza gris lisa a ligeramente rugosa. Hojas compuestas paripinnadas de 25-35 cm con 4-6 pares de foliolos elípticos grandes de 8-15 cm, con glándulas nectaríferas circulares entre los foliolos. Flores blancas a crema, tubulares con numerosos estambres largos (3-4 cm), agrupadas en racimos axilares. Frutos en vainas cilíndricas largas de 30-100 cm, ligeramente aplanadas y acanaladas longitudinalmente, verdes que se oscurecen al madurar. Semillas grandes (2-3 cm) envueltas en pulpa blanca algodonosa, dulce y comestible, rica en azúcares naturales. Árbol nitrogenante que mejora la fertilidad del suelo.",
     traditionalUse: "La forma de uso se enfoca en tratar problemas de empacho, diarrea y disentería.",
     preparation: [
-      "Decocción: corteza hervida para tratar diarrea.",
-      "Consumo fresco: pulpa de las vainas como alimento nutritivo.",
-      "Cataplasma: hojas machacadas aplicadas en zonas inflamadas."
+      "Se hierven 100 gramos de corteza aproximadamente en un litro de agua, se deja reposar y enfriar, y se toma como agua de tiempo."
     ],
     location: "Presente en zonas tropicales de Tabasco: Teapa, Tacotalpa y Huimanguillo",
     mapCoordinates: {
