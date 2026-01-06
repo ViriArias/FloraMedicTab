@@ -259,11 +259,11 @@ export const plants: Plant[] = [
       "Chayamansa"
     ],
     characteristics: "Arbusto perenne de la familia Euphorbiaceae de 2-6 metros de altura, con tallos herbáceos cuando jóvenes que se lignifican con el tiempo. Presenta hojas grandes, palmadas, alternas de 15-30 cm de diámetro, divididas en 5-7 lóbulos profundos con márgenes dentados de color verde brillante. Las hojas contienen pelos urticantes que pueden causar irritación al contacto directo. Flores pequeñas blancas agrupadas en inflorescencias. La planta destaca por su excepcional valor nutricional: rica en proteínas (hasta 25% en peso seco), hierro, calcio, vitamina A, vitamina C, complejo B y minerales esenciales. Contiene glucósidos cianogénicos que se eliminan completamente mediante cocción. Sistema radicular vigoroso y resistencia a la sequía.",
-    traditionalUse: "Conocida como espinaca maya, es usada tradicionalmente para tratar dolores de riñon, diferentes tipos de granos y para la diabetes. Tambien se utiliza para aliviar problemas digestivos y fortalecer los huesos y la circulación.",
+    traditionalUse: "Conocida como espinaca maya, es usada tradicionalmente para tratar dolores de riñón, diferentes tipos de granos y para la diabetes. También se utiliza para aliviar problemas digestivos y fortalecer los huesos y la circulación.",
     preparation: [
-      "Para dolor de riñones: preparar un té con las hojas y tomar como agua de tiempo",
-      "Para granos: aplicar la savia directamente en la parte afectada",
-      "Para diabetes: hervir las hojas y tomar en un vaso tres veces al día"
+      "Para dolor de riñones: preparar un té con las hojas y tomar como agua de tiempo.",
+      "Para granos: aplicar la savia directamente en la parte afectada.",
+      "Para diabetes: hervir las hojas y tomar en un vaso tres veces al día."
     ],
     location: "Ampliamente distribuida en zonas tropicales de Tabasco, especialmente en Centro, Nacajuca y Jalpa de Méndez",
     mapCoordinates: {
@@ -305,9 +305,9 @@ export const plants: Plant[] = [
     characteristics: "Planta herbácea o arbustiva de la familia Fabaceae de 1-2 metros de altura. Tallos erectos, ramificados y ligeramente pubescentes. Hojas trifoliadas alternas de color verde intenso, con foliolos lanceolados de 3-6 cm de largo. Flores pequeñas amarillas agrupadas en racimos axilares. Vainas aplanadas conteniendo 4-6 semillas. Las hojas son comestibles, aromáticas y de sabor suave. Rica en proteínas vegetales (hasta 8%), calcio, hierro, betacaroteno y fibra. Planta nitrogenante que mejora la fertilidad del suelo. Crece rápidamente en suelos húmedos y bien drenados.",
     traditionalUse: "Utilizada en la gastronomía tradicional y como planta medicinal para aliviar dolores de cabeza, mejorar la lactancia materna y como sedante natural.",
     preparation: [
-      "Infusión: 5-7 hojas en 1 taza de agua caliente para dolor de cabeza",
-      "Consumo cocido: hojas hervidas en tamales, sopas o arroz",
-      "Té lactogénico: infusión de hojas para estimular producción de leche materna"
+      "Infusión: 5-7 hojas en 1 taza de agua caliente para dolor de cabeza.",
+      "Consumo cocido: hojas hervidas en tamales, sopas o arroz.",
+      "Té lactogénico: infusión de hojas para estimular producción de leche materna."
     ],
     location: "Común en zonas húmedas de Tabasco, especialmente en Centro, Macuspana y Tenosique",
     mapCoordinates: {
@@ -356,8 +356,8 @@ export const plants: Plant[] = [
     characteristics: "Árbol caducifolio de la familia Fabaceae de 5-12 metros de altura. Tronco recto con corteza lisa de color gris claro a oscuro que se desprende en placas delgadas. Hojas compuestas imparipinnadas de 15-30 cm con 7-17 foliolos ovalados de 4-7 cm. Flores papilionáceas de color rosado, lila o blanco pálido, aromáticas, agrupadas en racimos de 10-30 cm de longitud que aparecen antes o junto con las hojas nuevas. Frutos en vainas aplanadas de 10-15 cm con 4-10 semillas planas. Madera resistente y duradera. Sistema radicular profundo y nitrogenante que enriquece el suelo. Resistente a la sequía y se regenera fácilmente por estacas.",
     traditionalUse: "Utilizada para tratar problemas como la conjuntivitis, diferentes tipos de granos y en algunos casos para bajar la fiebre.",
     preparation: [
-      "Para granos y fiebre: hervir las hojas en agua y con esa agua realizar baños al enfermo",
-      "Para conjuntivitis: con el mismo cocimiento, empapar una bolita de algodón y hacer lavado en los ojos"
+      "Para granos y fiebre: hervir las hojas en agua y con esa agua realizar baños al enfermo.",
+      "Para conjuntivitis: con el mismo cocimiento, empapar una bolita de algodón y hacer lavado en los ojos."
     ],
     location: "Común en cercas vivas y terrenos de Tabasco: Centro, Cárdenas, Cunduacán y todos los municipios",
     mapCoordinates: {
@@ -389,9 +389,9 @@ export const plants: Plant[] = [
     characteristics: "Árbol perenne de la familia Fabaceae de 8-15 metros de altura, con copa amplia y densa. Tronco cilíndrico con corteza gris lisa a ligeramente rugosa. Hojas compuestas paripinnadas de 25-35 cm con 4-6 pares de foliolos elípticos grandes de 8-15 cm, con glándulas nectaríferas circulares entre los foliolos. Flores blancas a crema, tubulares con numerosos estambres largos (3-4 cm), agrupadas en racimos axilares. Frutos en vainas cilíndricas largas de 30-100 cm, ligeramente aplanadas y acanaladas longitudinalmente, verdes que se oscurecen al madurar. Semillas grandes (2-3 cm) envueltas en pulpa blanca algodonosa, dulce y comestible, rica en azúcares naturales. Árbol nitrogenante que mejora la fertilidad del suelo.",
     traditionalUse: "La corteza se usa para tratar diarrea y disentería. Las semillas y pulpa son nutritivas. Las hojas se emplean para aliviar inflamaciones.",
     preparation: [
-      "Decocción: corteza hervida para tratar diarrea",
-      "Consumo fresco: pulpa de las vainas como alimento nutritivo",
-      "Cataplasma: hojas machacadas aplicadas en zonas inflamadas"
+      "Decocción: corteza hervida para tratar diarrea.",
+      "Consumo fresco: pulpa de las vainas como alimento nutritivo.",
+      "Cataplasma: hojas machacadas aplicadas en zonas inflamadas."
     ],
     location: "Presente en zonas tropicales de Tabasco: Teapa, Tacotalpa y Huimanguillo",
     mapCoordinates: {
@@ -451,9 +451,9 @@ export const plants: Plant[] = [
     characteristics: "Planta trepadora herbácea anual de la familia Cucurbitaceae con tallos angulosos de hasta 5 metros que se sostienen mediante zarcillos espirales. Hojas alternas, palmadas, profundamente lobuladas (5-7 lóbulos) de 4-12 cm de diámetro con márgenes dentados. Flores amarillas unisexuales solitarias de 1.5-2 cm. Frutos oblongos fusiformes de 8-25 cm con superficie distintivamente verrugosa y tuberculada, verdes inmaduros que se tornan amarillo-naranja al madurar, dehiscentes que exponen semillas aplanadas cubiertas con arilo rojo. Sabor amargo característico debido a la momordicina. Planta rica en vitamina C, hierro y compuestos bioactivos como charantina, polipéptido-P y vicina. Crece vigorosamente en climas cálidos.",
     traditionalUse: "Reconocida por sus propiedades antidiabéticas, también se usa para parásitos intestinales, afecciones de la piel y como depurativo de la sangre.",
     preparation: [
-      "Infusión: 2-3 hojas en 1 taza de agua para controlar diabetes",
-      "Jugo: fruto verde licuado, tomar pequeñas cantidades en ayunas",
-      "Decocción: hojas hervidas para tratar parásitos intestinales"
+      "Infusión: 2-3 hojas en 1 taza de agua para controlar diabetes.",
+      "Jugo: fruto verde licuado, tomar pequeñas cantidades en ayunas.",
+      "Decocción: hojas hervidas para tratar parásitos intestinales."
     ],
     location: "Crece silvestre y cultivado en patios de Tabasco: Centro, Cárdenas y Comalcalco",
     mapCoordinates: {
@@ -505,9 +505,9 @@ export const plants: Plant[] = [
     characteristics: "Planta herbácea perenne de la familia Euphorbiaceae de 20-80 cm de altura, muy ramificada desde la base. Tallos erectos o ascendentes, cilíndricos y pubescentes. Hojas alternas, ovadas a rómbicas de 2-6 cm, con bordes serrados, pecioladas, de textura suave. Flores pequeñas unisexuales dispuestas en espigas axilares delgadas de color verde amarillento. Las flores femeninas forman estructuras colgantes características. Frutos en cápsulas pequeñas de 1.5 mm. Raíz pivotante. Planta rica en elagitaninos, especialmente corilagina, además de flavonoides y compuestos fenólicos. Crece como maleza en terrenos alterados, orillas de caminos y cultivos. Alta capacidad de reproducción y dispersión.",
     traditionalUse: "Utilizada tradicionalmente para tratar enfermedades infecciosas, inflamaciones, heridas y como antibacteriano natural. Es apreciada en la medicina popular de Tabasco por sus propiedades curativas.",
     preparation: [
-      "Extracto etanólico: maceración de partes aéreas de la planta para uso antibacteriano",
-      "Infusión: hojas secas en agua caliente para infecciones",
-      "Cataplasma: hojas machacadas aplicadas sobre heridas e inflamaciones"
+      "Extracto etanólico: maceración de partes aéreas de la planta para uso antibacteriano.",
+      "Infusión: hojas secas en agua caliente para infecciones.",
+      "Cataplasma: hojas machacadas aplicadas sobre heridas e inflamaciones."
     ],
     location: "Se encuentra en zonas tropicales de Tabasco, común en terrenos cultivados y áreas silvestres de todos los municipios",
     mapCoordinates: {
@@ -549,9 +549,9 @@ export const plants: Plant[] = [
     characteristics: "Planta trepadora perenne de la familia Passifloraceae con tallos cilíndricos leñosos de hasta 10 metros. Hojas alternas, coriáceas (de ahí su nombre científico), bilobadas con forma característica que recuerda alas de murciélago, de 8-15 cm de longitud, verde oscuro brillante en el haz y más pálidas en el envés. Zarcillos axilares simples para trepar. Flores solitarias axilares de 4-6 cm de diámetro, verdosas a amarillentas con corona de filamentos morados o blancos, estructura típica de las pasionarias. Frutos ovoides carnosos de 3-5 cm, verdes que maduran a amarillo-anaranjado, comestibles con pulpa dulce-ácida. Rica en flavonoides, alcaloides harmánicos y compuestos fenólicos con propiedades medicinales. Crece en bosques húmedos y zonas sombreadas.",
     traditionalUse: "Empleada para tratar problemas respiratorios, tos, asma, fiebre y como antiinflamatorio. También se usa para afecciones nerviosas y como neuroprotector.",
     preparation: [
-      "Infusión: 5-7 hojas en 1 litro de agua para problemas respiratorios",
-      "Decocción: hervir hojas por 15 minutos para tratar fiebre",
-      "Jarabe: infusión concentrada con miel para tos persistente"
+      "Infusión: 5-7 hojas en 1 litro de agua para problemas respiratorios.",
+      "Decocción: hervir hojas por 15 minutos para tratar fiebre.",
+      "Jarabe: infusión concentrada con miel para tos persistente."
     ],
     location: "Se encuentra en zonas sombreadas y húmedas de Tabasco: Teapa, Tacotalpa y Macuspana",
     mapCoordinates: {
@@ -605,9 +605,9 @@ export const plants: Plant[] = [
     characteristics: "Planta herbácea perenne suculenta de la familia Commelinaceae de 20-40 cm de altura. Tallos cortos, carnosos, de crecimiento rosetado. Hojas basales lanceoladas linear-espatuladas de 15-35 cm de largo por 4-7 cm de ancho, rígidas, carnosas, dispuestas en espiral densa. Haz verde oscuro brillante y envés de color púrpura intenso característico debido a antocianinas. Flores pequeñas blancas de tres pétalos agrupadas en inflorescencias protegidas por brácteas en forma de bote o cuna de color púrpura en la base de la planta. Raíces fibrosas superficiales. Savia mucilaginosa transparente con propiedades medicinales. Resistente a la sequía y de fácil propagación vegetativa. Crece en lugares sombreados y húmedos.",
     traditionalUse: "Utilizada para afecciones respiratorias, tos, bronquitis, problemas digestivos y como antiinflamatorio. También para heridas y quemaduras.",
     preparation: [
-      "Jarabe: hojas cocidas con miel para tos y bronquitis",
-      "Infusión: 3-4 hojas en 1 litro de agua para problemas digestivos",
-      "Cataplasma: hojas machacadas aplicadas sobre heridas para cicatrizar"
+      "Jarabe: hojas cocidas con miel para tos y bronquitis.",
+      "Infusión: 3-4 hojas en 1 litro de agua para problemas digestivos.",
+      "Cataplasma: hojas machacadas aplicadas sobre heridas para cicatrizar."
     ],
     location: "Cultivada ampliamente en jardines y patios de Tabasco, especialmente en Centro, Paraíso y Cárdenas",
     mapCoordinates: {
@@ -654,9 +654,9 @@ export const plants: Plant[] = [
     characteristics: "Arbusto perenne de la familia Acanthaceae de 1-2 metros de altura, muy ramificado. Tallos cuadrangulares ligeramente pubescentes. Hojas simples opuestas, ovaladas a elípticas de 5-12 cm de largo por 2-5 cm de ancho, con ápice agudo y base cuneada, verde oscuro en el haz. Flores tubulares llamativas de color naranja-rojizo a rojo intenso de 3-4 cm de longitud, bilabiadas, agrupadas en densas espigas terminales erectas de 10-20 cm. Florece abundantemente casi todo el año. Frutos en cápsulas pequeñas. Planta rica en antraquinonas, flavonoides, taninos y compuestos fenólicos. Las hojas tiñen el agua de color azul-morado al hervirlas. Crece en climas cálidos y templados.",
     traditionalUse: "Reconocida para purificar la sangre, tratar anemia, regular menstruación, controlar diabetes y como antiinflamatorio. También para problemas digestivos.",
     preparation: [
-      "Infusión: 5-7 hojas en 1 litro de agua para purificar sangre y anemia",
-      "Decocción: hervir hojas por 15 minutos para regular menstruación",
-      "Té: hojas secas para controlar niveles de glucosa"
+      "Infusión: 5-7 hojas en 1 litro de agua para purificar sangre y anemia.",
+      "Decocción: hervir hojas por 15 minutos para regular menstruación.",
+      "Té: hojas secas para controlar niveles de glucosa."
     ],
     location: "Común en huertos medicinales de Tabasco: Centro, Cunduacán y Nacajuca",
     mapCoordinates: {
@@ -696,9 +696,9 @@ export const plants: Plant[] = [
     characteristics: "Planta herbácea suculenta perenne de la familia Lamiaceae de 30-90 cm de altura. Tallos carnosos cuadrangulares, erectos o ascendentes, pubescentes. Hojas opuestas grandes, gruesas, carnosas, anchamente ovadas de 4-10 cm, con margen crenado-dentado, muy aromáticas, cubiertas de pelos finos y glandulares que producen aceites esenciales. Color verde grisáceo. Inflorescencias en espigas terminales erectas con flores pequeñas bilabiadas de color blanco, rosado o morado pálido. Aroma intenso característico similar al orégano y tomillo debido a su alto contenido de timol y carvacrol. Raíces superficiales fibrosas. Se propaga fácilmente por esquejes. Crece bien en climas cálidos.",
     traditionalUse: "Ampliamente usado para afecciones respiratorias, tos, asma, bronquitis, problemas digestivos y como expectorante. También para dolor de oído.",
     preparation: [
-      "Jarabe: hojas licuadas con miel para tos y bronquitis",
-      "Infusión: 3-5 hojas en 1 taza de agua para problemas digestivos",
-      "Gotas: jugo de hojas frescas tibio en el oído para dolor"
+      "Jarabe: hojas licuadas con miel para tos y bronquitis.",
+      "Infusión: 3-5 hojas en 1 taza de agua para problemas digestivos.",
+      "Gotas: jugo de hojas frescas tibio en el oído para dolor."
     ],
     location: "Cultivada en patios y jardines de todo Tabasco, especialmente en zonas urbanas y rurales de todos los municipios",
     mapCoordinates: {
@@ -743,9 +743,9 @@ export const plants: Plant[] = [
     characteristics: "Árbol espinoso de la familia Fabaceae de 6-15 metros de altura. Tronco retorcido irregular con corteza gris oscura a negra, profundamente fisurada. Ramas con espinas cortas y agudas. Hojas compuestas bipinnadas de 8-15 cm con 3-4 pares de pinnas y numerosos foliolos pequeños oblongos de 8-12 mm. Flores amarillas fragantes de 1-1.5 cm agrupadas en racimos axilares y terminales. Frutos en vainas aplanadas oblongas de 3-5 cm que se abren al madurar liberando 1-2 semillas. Madera extremadamente dura y densa con duramen de color rojizo intenso que contiene hematoxilina, compuesto que produce tinte negro-azul. Históricamente muy valorado en la industria textil. Resistente a la sequía y crece en suelos calizos.",
     traditionalUse: "Utilizado tradicionalmente para tratar diarrea, disentería, problemas digestivos y como astringente. La madera y corteza tienen propiedades medicinales. También usado históricamente como tinte natural.",
     preparation: [
-      "Decocción: corteza hervida para tratar diarrea y disentería",
-      "Infusión: astillas de madera en agua para problemas digestivos",
-      "Té astringente: corteza en agua caliente para afecciones intestinales"
+      "Decocción: corteza hervida para tratar diarrea y disentería.",
+      "Infusión: astillas de madera en agua para problemas digestivos.",
+      "Té astringente: corteza en agua caliente para afecciones intestinales."
     ],
     location: "Se encuentra en zonas costeras y selvas bajas de Tabasco: Paraíso, Comalcalco, Cárdenas y Huimanguillo",
     mapCoordinates: {
@@ -792,9 +792,9 @@ export const plants: Plant[] = [
     characteristics: "Hierba anual erecta de la familia Asteraceae de 40-80 cm de altura. Tallo cilíndrico ramificado de color verde glauco con tonos púrpuras. Hojas simples alternas, linear-lanceoladas a oblanceoladas de 3-8 cm de largo por 0.5-2 cm de ancho, sésiles, con glándulas translúcidas evidentes que producen aceites esenciales aromáticos. Margen entero o ligeramente dentado. Flores pequeñas tubulares de color púrpura agrupadas en capítulos cilíndricos terminales de 1-2 cm rodeados por brácteas. Aroma fuerte, penetrante y característico descrito como cítrico-herbal. Semillas pequeñas alargadas con vilano plumoso. Rica en compuestos volátiles como terpenos. Crece como ruderal en terrenos alterados. Planta comestible muy apreciada en la gastronomía mexicana.",
     traditionalUse: "Utilizada en gastronomía tradicional y como planta medicinal para problemas digestivos, reducir presión arterial, aliviar dolores de estómago y protección renal.",
     preparation: [
-      "Infusión: 5-7 hojas frescas en 1 taza de agua para digestión",
-      "Consumo fresco: hojas crudas en tacos, ensaladas y salsas",
-      "Té: hojas secas para reducir presión arterial"
+      "Infusión: 5-7 hojas frescas en 1 taza de agua para digestión.",
+      "Consumo fresco: hojas crudas en tacos, ensaladas y salsas.",
+      "Té: hojas secas para reducir presión arterial."
     ],
     location: "Crece silvestre en terrenos de Tabasco y se cultiva en huertos de Centro, Cárdenas y Huimanguillo",
     mapCoordinates: {
@@ -826,10 +826,10 @@ export const plants: Plant[] = [
     characteristics: "Árbol frutal perenne neotropical de la familia Annonaceae, de gran importancia económica y ampliamente cultivado en regiones tropicales de América Central y del Sur, África Occidental, Central y Oriental, y el Sudeste Asiático. México es uno de los principales países productores junto con Brasil y Venezuela, con un cultivo que abarca 2,702 hectáreas y tres variedades clonales registradas (Guanay-1, Guanay-2 y Guanay-3). Árbol de 4-10 metros de altura con tronco recto y corteza gris lisa. Copa piramidal con ramas bajas. Hojas simples alternas, oblongo-elípticas de 8-16 cm de largo por 3-7 cm de ancho, coriáceas, verde oscuro brillante en el haz y verde pálido en el envés, aromáticas al estrujarlas. Flores solitarias o en grupos pequeños de 4-6 cm de diámetro con 3 pétalos externos carnosos verde-amarillentos. Frutos sincarpos grandes de 15-35 cm con peso de 2-7 kg, cubiertos de espinas suaves carnosas. Pulpa blanca aromática, jugosa, de sabor agridulce. En climas tropicales produce frutos durante todo el año, con picos en primavera e inicio de otoño. Su propagación es principalmente por injerto o portainjertos de plántulas.",
     traditionalUse: "El uso de la guanábana se remonta a tiempos precolombinos; culturas como los Mayas la utilizaban tanto para consumo como para tributo. Existe evidencia arqueológica de su consumo desde al menos 3400 a.C. y registros en Perú asociados con la cultura Chimú alrededor del año 1000 d.C. Se le atribuyen propiedades antibacterianas, antiinflamatorias, antioxidantes y antitumorales, relacionadas con metabolitos secundarios como taninos, saponinas, polifenoles, alcaloides, ácidos grasos y acetogeninas. En medicina tradicional se utilizan infusiones de diferentes partes de la planta para tratar infecciones parasitarias, fiebre, enfermedades hepáticas, digestivas y otras afecciones.",
     preparation: [
-      "Infusión de hojas: 3-5 hojas secas en 1 litro de agua para diabetes e hipertensión",
-      "Té de hojas: como sedante natural y para mejorar la calidad del sueño",
-      "Consumo del fruto fresco: pulpa rica en proteínas, carbohidratos, vitaminas B1, B2 y C",
-      "Jugos y procesados: frescos, helados, yogures y mermeladas como fuente de vitaminas, minerales y fibra dietética"
+      "Infusión de hojas: 3-5 hojas secas en 1 litro de agua para diabetes e hipertensión.",
+      "Té de hojas: como sedante natural y para mejorar la calidad del sueño.",
+      "Consumo del fruto fresco: pulpa rica en proteínas, carbohidratos, vitaminas B1, B2 y C.",
+      "Jugos y procesados: frescos, helados, yogures y mermeladas como fuente de vitaminas, minerales y fibra dietética."
     ],
     location: "Cultivada en huertos familiares del sureste de México, común en Tabasco, Campeche, Chiapas y regiones tropicales de Centro, Cárdenas y Comalcalco",
     mapCoordinates: {
@@ -876,10 +876,10 @@ export const plants: Plant[] = [
     characteristics: "Árbol pequeño a mediano de la familia Fabaceae de 5-12 metros de altura. Tronco tortuoso con corteza gris-pardusca lisa a finamente fisurada. Copa irregular extendida. Hojas simples alternas, bilobadas con forma característica de pezuña o pata de vaca, de 8-15 cm de largo por 10-18 cm de ancho, coriáceas, con 7-9 nervios prominentes que parten de la base. Lóbulos divididos hasta 1/3 o la mitad de su longitud con ápices redondeados. Flores grandes vistosas de 8-12 cm de diámetro, con 5 pétalos blancos a blanco-cremosos, estambres numerosos blancos. Inflorescencias en racimos terminales. Frutos en vainas aplanadas lineares de 15-30 cm de largo que se abren al madurar. Semillas aplanadas ovaladas. Planta rica en flavonoides, cumarinas y compuestos fenólicos con propiedades medicinales, especialmente hipoglucemiantes. Crece en bosques y áreas abiertas.",
     traditionalUse: "Ampliamente utilizada en medicina tradicional para tratar diabetes mellitus, reducir niveles de glucosa, colesterol y triglicéridos. También para problemas renales y como diurético.",
     preparation: [
-      "Infusión de hojas: 2-3 hojas secas en 1 litro de agua, tomar 2-3 veces al día para diabetes",
-      "Té: hojas secas en agua caliente como hipoglucemiante",
-      "Decocción: hojas hervidas 10 minutos para control de glucosa",
-      "Consumo preventivo: infusión diaria en personas con prediabetes"
+      "Infusión de hojas: 2-3 hojas secas en 1 litro de agua, tomar 2-3 veces al día para diabetes.",
+      "Té: hojas secas en agua caliente como hipoglucemiante.",
+      "Decocción: hojas hervidas 10 minutos para control de glucosa.",
+      "Consumo preventivo: infusión diaria en personas con prediabetes."
     ],
     location: "Cultivada y naturalizada en zonas cálidas de Tabasco, común en patios, parques y orillas de caminos de Centro, Cárdenas, Teapa y Tacotalpa",
     mapCoordinates: {
@@ -933,10 +933,10 @@ export const plants: Plant[] = [
     characteristics: "Árbol de crecimiento rápido de la familia Urticaceae de 8-20 metros de altura. Tronco hueco cilíndrico segmentado con corteza gris-blanquecina lisa. Copa en forma de paraguas con ramas ascendentes en disposición candelabriforme. Hojas grandes palmatilobadas peltadas de 30-60 cm de diámetro con 7-11 lóbulos profundos, haz verde oscuro áspero y envés blanco-plateado densamente tomentoso. Pecíolos largos huecos (30-50 cm). Inflorescencias en espigas digitadas erectas. Frutos pequeños carnosos agregados comestibles. Troncos huecos habitados por hormigas Azteca en simbiosis mutualista. Planta pionera de sucesión secundaria, coloniza rápidamente áreas perturbadas. Rica en compuestos fenólicos, flavonoides y ácidos triterpénicos con propiedades medicinales múltiples. Látex blanco abundante. Crece en bosques húmedos, orillas de ríos y áreas abiertas.",
     traditionalUse: "Utilizada tradicionalmente para tratar problemas respiratorios (asma, bronquitis, tos), diabetes, hipertensión, inflamación y nerviosismo. Las hojas son la parte más utilizada medicinalmente.",
     preparation: [
-      "Infusión de hojas: 2-3 hojas secas en 1 litro de agua para asma y bronquitis",
-      "Té: hojas secas para controlar diabetes e hipertensión",
-      "Jarabe: infusión concentrada con miel para tos persistente",
-      "Inhalación: vapor de hojas hervidas para problemas respiratorios"
+      "Infusión de hojas: 2-3 hojas secas en 1 litro de agua para asma y bronquitis.",
+      "Té: hojas secas para controlar diabetes e hipertensión.",
+      "Jarabe: infusión concentrada con miel para tos persistente.",
+      "Inhalación: vapor de hojas hervidas para problemas respiratorios."
     ],
     location: "Común en bosques secundarios y orillas de ríos de toda la región tropical de Tabasco, especialmente en Teapa, Tacotalpa, Macuspana y Tenosique",
     mapCoordinates: {
