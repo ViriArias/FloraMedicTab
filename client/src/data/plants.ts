@@ -447,11 +447,10 @@ export const plants: Plant[] = [
       "Pera balsámica"
     ],
     characteristics: "Planta trepadora herbácea anual de la familia Cucurbitaceae con tallos angulosos de hasta 5 metros que se sostienen mediante zarcillos espirales. Hojas alternas, palmadas, profundamente lobuladas (5-7 lóbulos) de 4-12 cm de diámetro con márgenes dentados. Flores amarillas unisexuales solitarias de 1.5-2 cm. Frutos oblongos fusiformes de 8-25 cm con superficie distintivamente verrugosa y tuberculada, verdes inmaduros que se tornan amarillo-naranja al madurar, dehiscentes que exponen semillas aplanadas cubiertas con arilo rojo. Sabor amargo característico debido a la momordicina. Planta rica en vitamina C, hierro y compuestos bioactivos como charantina, polipéptido-P y vicina. Crece vigorosamente en climas cálidos.",
-    traditionalUse: "Reconocida por sus propiedades antidiabéticas, también se usa para parásitos intestinales, afecciones de la piel y como depurativo de la sangre.",
+    traditionalUse: "Utilizada para tratar problemas de fiebre, cólicos y dolor de cabeza.",
     preparation: [
-      "Infusión: 2-3 hojas en 1 taza de agua para controlar diabetes.",
-      "Jugo: fruto verde licuado, tomar pequeñas cantidades en ayunas.",
-      "Decocción: hojas hervidas para tratar parásitos intestinales."
+      "Para tratar cólicos se debe hervir las hojas en forma de té y tomar como agua de tiempo.",
+      "Para el caso de fiebre se utilizan las hojas y las ramas cocidas para realizar baños al enfermo y del mismo modo se utiliza para los dolores de cabeza."
     ],
     location: "Crece silvestre y cultivado en patios de Tabasco: Centro, Cárdenas y Comalcalco",
     mapCoordinates: {
