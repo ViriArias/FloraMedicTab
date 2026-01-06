@@ -356,9 +356,8 @@ export const plants: Plant[] = [
     characteristics: "Árbol caducifolio de la familia Fabaceae de 5-12 metros de altura. Tronco recto con corteza lisa de color gris claro a oscuro que se desprende en placas delgadas. Hojas compuestas imparipinnadas de 15-30 cm con 7-17 foliolos ovalados de 4-7 cm. Flores papilionáceas de color rosado, lila o blanco pálido, aromáticas, agrupadas en racimos de 10-30 cm de longitud que aparecen antes o junto con las hojas nuevas. Frutos en vainas aplanadas de 10-15 cm con 4-10 semillas planas. Madera resistente y duradera. Sistema radicular profundo y nitrogenante que enriquece el suelo. Resistente a la sequía y se regenera fácilmente por estacas.",
     traditionalUse: "Utilizada para tratar problemas como la conjuntivitis, diferentes tipos de granos y en algunos casos para bajar la fiebre.",
     preparation: [
-      "Para conjuntivitis: preparar una infusión con las hojas y aplicar como lavado ocular tibio",
-      "Para granos: machacar las hojas y aplicar directamente sobre la zona afectada",
-      "Para bajar la fiebre: hervir las hojas y tomar como té varias veces al día"
+      "Para granos y fiebre: hervir las hojas en agua y con esa agua realizar baños al enfermo",
+      "Para conjuntivitis: con el mismo cocimiento, empapar una bolita de algodón y hacer lavado en los ojos"
     ],
     location: "Común en cercas vivas y terrenos de Tabasco: Centro, Cárdenas, Cunduacán y todos los municipios",
     mapCoordinates: {
