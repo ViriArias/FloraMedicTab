@@ -930,10 +930,10 @@ export const plants: Plant[] = [
     characteristics: "Árbol de crecimiento rápido de la familia Urticaceae de 8-20 metros de altura. Tronco hueco cilíndrico segmentado con corteza gris-blanquecina lisa. Copa en forma de paraguas con ramas ascendentes en disposición candelabriforme. Hojas grandes palmatilobadas peltadas de 30-60 cm de diámetro con 7-11 lóbulos profundos, haz verde oscuro áspero y envés blanco-plateado densamente tomentoso. Pecíolos largos huecos (30-50 cm). Inflorescencias en espigas digitadas erectas. Frutos pequeños carnosos agregados comestibles. Troncos huecos habitados por hormigas Azteca en simbiosis mutualista. Planta pionera de sucesión secundaria, coloniza rápidamente áreas perturbadas. Rica en compuestos fenólicos, flavonoides y ácidos triterpénicos con propiedades medicinales múltiples. Látex blanco abundante. Crece en bosques húmedos, orillas de ríos y áreas abiertas.",
     traditionalUse: "Antirreumático, diabetes, presión arterial, problemas renales, piquetes de alacrán, hormigas y verrugas.",
     preparation: [
-      "Infusión de hojas: 2-3 hojas secas en 1 litro de agua para asma y bronquitis.",
-      "Té: hojas secas para controlar diabetes e hipertensión.",
-      "Jarabe: infusión concentrada con miel para tos persistente.",
-      "Inhalación: vapor de hojas hervidas para problemas respiratorios."
+      "Para dolores reumáticos, poner cuatro o cinco hojas tiernas de guarumo en alcohol con tres dientes de ajo bien picados, dejar bien tapado el recipiente donde se coloca por 15 días y posteriormente aplicarlo en forma de frotación sobre la parte afectada.",
+      "En el caso de diabetes, el tratamiento consiste en emplear la infusión de las hojas, rama, corteza o raíz, como agua de uso.",
+      "Para el piquete de alacrán y hormigas, se debe lavar la parte afectada con el cocimiento de las hojas.",
+      "Para verrugas se aplica directamente el látex."
     ],
     location: "Común en bosques secundarios y orillas de ríos de toda la región tropical de Tabasco, especialmente en Teapa, Tacotalpa, Macuspana y Tenosique",
     mapCoordinates: {
