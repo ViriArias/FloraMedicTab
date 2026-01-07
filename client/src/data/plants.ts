@@ -928,7 +928,7 @@ export const plants: Plant[] = [
       "Kooch (Maya)"
     ],
     characteristics: "Árbol de crecimiento rápido de la familia Urticaceae de 8-20 metros de altura. Tronco hueco cilíndrico segmentado con corteza gris-blanquecina lisa. Copa en forma de paraguas con ramas ascendentes en disposición candelabriforme. Hojas grandes palmatilobadas peltadas de 30-60 cm de diámetro con 7-11 lóbulos profundos, haz verde oscuro áspero y envés blanco-plateado densamente tomentoso. Pecíolos largos huecos (30-50 cm). Inflorescencias en espigas digitadas erectas. Frutos pequeños carnosos agregados comestibles. Troncos huecos habitados por hormigas Azteca en simbiosis mutualista. Planta pionera de sucesión secundaria, coloniza rápidamente áreas perturbadas. Rica en compuestos fenólicos, flavonoides y ácidos triterpénicos con propiedades medicinales múltiples. Látex blanco abundante. Crece en bosques húmedos, orillas de ríos y áreas abiertas.",
-    traditionalUse: "Utilizada tradicionalmente para tratar problemas respiratorios (asma, bronquitis, tos), diabetes, hipertensión, inflamación y nerviosismo. Las hojas son la parte más utilizada medicinalmente.",
+    traditionalUse: "Antirreumático, diabetes, presión arterial, problemas renales, piquetes de alacrán, hormigas y verrugas.",
     preparation: [
       "Infusión de hojas: 2-3 hojas secas en 1 litro de agua para asma y bronquitis.",
       "Té: hojas secas para controlar diabetes e hipertensión.",
