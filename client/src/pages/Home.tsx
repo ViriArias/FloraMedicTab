@@ -73,8 +73,7 @@ export default function Home() {
             <div>
               <h3 className="font-serif text-xl font-semibold mb-3">Sobre el Catálogo</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Este catálogo documenta las plantas medicinales tradicionales del estado de Tabasco,
-                respaldadas por investigación científica y conocimiento ancestral.
+                Este catálogo documenta las plantas medicinales usadas tradicionalmente en el estado de Tabasco. Basados en el libro del Autor: Francisco Maldonado Mares. Referencia artículos de investigación científica de diversos investigadores.
               </p>
             </div>
             <div>
