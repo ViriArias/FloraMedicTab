@@ -181,7 +181,6 @@ import cundeamorGal6 from "@assets/cundeamor_gal_6.jpeg";
 import cundeamorGal7 from "@assets/cundeamor_gal_7.jpeg";
 import cundeamorGal8 from "@assets/cundeamor_gal_8.jpeg";
 import cundeamorGal9 from "@assets/cundeamor_gal_9.jpeg";
-import cundeamorGal10 from "@assets/cundeamor_gal_10.jpeg";
 import cundeamorGal11 from "@assets/cundeamor_gal_11.jpeg";
 import cundeamorGal12 from "@assets/cundeamor_gal_12.jpeg";
 import cundeamorGal13 from "@assets/cundeamor_gal_13.jpeg";
@@ -475,7 +474,6 @@ export const plants: Plant[] = [
       cundeamorGal7,
       cundeamorGal8,
       cundeamorGal9,
-      cundeamorGal10,
       cundeamorGal11,
       cundeamorGal12,
       cundeamorGal13,
