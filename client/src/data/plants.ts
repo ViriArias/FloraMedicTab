@@ -142,7 +142,6 @@ import guanabanaGal6 from "@assets/guanabanaGal6.jpeg";
 import guanabanaGal7 from "@assets/guanabanaGal7.jpeg";
 import guanabanaGal8 from "@assets/guanabanaGal8.jpeg";
 import guanabanaGal9 from "@assets/guanabanaGal9.jpeg";
-import guanabanaGal10 from "@assets/guanabanaGal10.jpeg";
 import guanabanaGal11 from "@assets/guanabanaGal11.jpeg";
 import guanabanaGal12 from "@assets/guanabanaGal12.jpeg";
 import guanabanaGal13 from "@assets/guanabanaGal13.jpeg";
@@ -848,7 +847,6 @@ export const plants: Plant[] = [
       guanabanaGal7,
       guanabanaGal8,
       guanabanaGal9,
-      guanabanaGal10,
       guanabanaGal11,
       guanabanaGal12,
       guanabanaGal13,
